@@ -1,7 +1,7 @@
 {
   "feed": "fractional-jobs-by-category",
   "description": "Fractional jobs grouped by functional role and industry",
-  "last_updated": "2026-11-28T07:01:54+04:00",
+  "last_updated": "2026-11-29T07:02:11+04:00",
   "by_functional_role": {
     "CFO": [
       {
@@ -1954,6 +1954,21 @@
     ],
     "Engineering": [
       {
+        "id": "fractional-product-engineer-traxintel",
+        "title": "Fractional Product Engineer",
+        "company": "TraxIntel",
+        "location": "Remote",
+        "url": "https://www.traxintel.com/careers/fractional-product-engineer",
+        "source": "TraxIntel",
+        "functional_role": "Engineering",
+        "industry": "Other",
+        "commitment": "10–20 hours/week retainer",
+        "compensation": null,
+        "description": "Fix production issues that block customer delivery and improve the reliability of dashboards, billing, reports, and other customer-facing workflows.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
+      {
         "title": "Director of Information Technology",
         "company": "Education Law Center-PA",
         "location": "Hybrid / Philadelphia, PA",
@@ -3610,6 +3625,36 @@
     ],
     "Legal": [
       {
+        "id": "security-compliance-advisor-traxintel",
+        "title": "Security & Compliance Advisor",
+        "company": "TraxIntel",
+        "location": "Remote",
+        "url": "https://www.traxintel.com/careers/security-compliance-advisor",
+        "source": "TraxIntel",
+        "functional_role": "Legal",
+        "industry": "Other",
+        "commitment": "4–8 hours/month",
+        "compensation": null,
+        "description": "Advise the founder on privacy, data retention, incident readiness, and enterprise security due diligence.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
+      {
+        "id": "fractional-compliance-atomic-invest",
+        "title": "Fractional Compliance",
+        "company": "Atomic Invest",
+        "location": "Remote / United States",
+        "url": "https://jobs.ashbyhq.com/atomic-invest/fe79efb8-27f4-468b-8e31-1e9de17e8234",
+        "source": "Ashby",
+        "functional_role": "Legal",
+        "industry": "FinTech",
+        "commitment": "Approximately 15–20 hours/week",
+        "compensation": null,
+        "description": "Support broker-dealer compliance through advertising review, vendor due diligence, communications monitoring, and employee trading oversight.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
+      {
         "title": "GRC & Privacy Consultant (Part-Time)",
         "company": "Firework",
         "location": "Remote / United States; hybrid possible",
@@ -3926,6 +3971,21 @@
       }
     ],
     "Marketing": [
+      {
+        "id": "growth-marketing-manager-cannabiz-credit-association",
+        "title": "Growth Marketing Manager",
+        "company": "Cannabiz Credit Association",
+        "location": "Remote / Canada and United States (U.S. preferred)",
+        "url": "https://wellfound.com/jobs/4903535-growth-marketing-manager",
+        "source": "Wellfound",
+        "functional_role": "Marketing",
+        "industry": "FinTech",
+        "commitment": null,
+        "compensation": "$2,000–$5,000/month for the fractional engagement",
+        "description": "Lead B2B demand generation, marketing automation, content, and partnerships for a credit reporting and risk intelligence platform serving the cannabis industry.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
       {
         "title": "Fractional GTM Engineer",
         "company": "Market Veep",
@@ -6198,6 +6258,21 @@
     ],
     "Product Manager": [
       {
+        "id": "fractional-technical-product-manager-brightscout",
+        "title": "Fractional Technical Product Manager",
+        "company": "BRIGHTSCOUT",
+        "location": "Remote / Latin America",
+        "url": "https://ats.rippling.com/brightscout/jobs/756fb6de-08e4-4afa-bc2a-7cc6962e324e",
+        "source": "Rippling",
+        "functional_role": "Product Manager",
+        "industry": "Other",
+        "commitment": "Flexible schedule tied to project needs",
+        "compensation": null,
+        "description": "Set product direction and own roadmaps and backlogs for client accounts, partnering with engineering and design to deliver the work.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
+      {
         "id": "fractional-director-of-product-strategy-design-computer-world-services",
         "title": "Fractional Director of Product Strategy & Design",
         "company": "Computer World Services",
@@ -6364,6 +6439,21 @@
       }
     ],
     "Sales": [
+      {
+        "id": "gtm-sales-ops-support-traxintel",
+        "title": "GTM & Sales Ops Support",
+        "company": "TraxIntel",
+        "location": "Remote",
+        "url": "https://www.traxintel.com/careers/gtm-sales-ops-support",
+        "source": "TraxIntel",
+        "functional_role": "Sales",
+        "industry": "Other",
+        "commitment": "5–10 hours/week",
+        "compensation": null,
+        "description": "Support founder-led sales through lead research, CRM upkeep, customer follow-ups, and preparation of proposals and review briefs.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
       {
         "id": "fractional-sdr-jobrunr",
         "title": "Fractional SDR",
@@ -9368,6 +9458,36 @@
     ],
     "FinTech": [
       {
+        "id": "fractional-compliance-atomic-invest",
+        "title": "Fractional Compliance",
+        "company": "Atomic Invest",
+        "location": "Remote / United States",
+        "url": "https://jobs.ashbyhq.com/atomic-invest/fe79efb8-27f4-468b-8e31-1e9de17e8234",
+        "source": "Ashby",
+        "functional_role": "Legal",
+        "industry": "FinTech",
+        "commitment": "Approximately 15–20 hours/week",
+        "compensation": null,
+        "description": "Support broker-dealer compliance through advertising review, vendor due diligence, communications monitoring, and employee trading oversight.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
+      {
+        "id": "growth-marketing-manager-cannabiz-credit-association",
+        "title": "Growth Marketing Manager",
+        "company": "Cannabiz Credit Association",
+        "location": "Remote / Canada and United States (U.S. preferred)",
+        "url": "https://wellfound.com/jobs/4903535-growth-marketing-manager",
+        "source": "Wellfound",
+        "functional_role": "Marketing",
+        "industry": "FinTech",
+        "commitment": null,
+        "compensation": "$2,000–$5,000/month for the fractional engagement",
+        "description": "Lead B2B demand generation, marketing automation, content, and partnerships for a credit reporting and risk intelligence platform serving the cannabis industry.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
+      {
         "id": "fractional-director-of-payments-operations-product-implementation-kadima-payments",
         "title": "Fractional Director of Payments Operations & Product Implementation",
         "company": "Kadima Payments",
@@ -11038,6 +11158,66 @@
       }
     ],
     "Other": [
+      {
+        "id": "fractional-product-engineer-traxintel",
+        "title": "Fractional Product Engineer",
+        "company": "TraxIntel",
+        "location": "Remote",
+        "url": "https://www.traxintel.com/careers/fractional-product-engineer",
+        "source": "TraxIntel",
+        "functional_role": "Engineering",
+        "industry": "Other",
+        "commitment": "10–20 hours/week retainer",
+        "compensation": null,
+        "description": "Fix production issues that block customer delivery and improve the reliability of dashboards, billing, reports, and other customer-facing workflows.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
+      {
+        "id": "gtm-sales-ops-support-traxintel",
+        "title": "GTM & Sales Ops Support",
+        "company": "TraxIntel",
+        "location": "Remote",
+        "url": "https://www.traxintel.com/careers/gtm-sales-ops-support",
+        "source": "TraxIntel",
+        "functional_role": "Sales",
+        "industry": "Other",
+        "commitment": "5–10 hours/week",
+        "compensation": null,
+        "description": "Support founder-led sales through lead research, CRM upkeep, customer follow-ups, and preparation of proposals and review briefs.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
+      {
+        "id": "security-compliance-advisor-traxintel",
+        "title": "Security & Compliance Advisor",
+        "company": "TraxIntel",
+        "location": "Remote",
+        "url": "https://www.traxintel.com/careers/security-compliance-advisor",
+        "source": "TraxIntel",
+        "functional_role": "Legal",
+        "industry": "Other",
+        "commitment": "4–8 hours/month",
+        "compensation": null,
+        "description": "Advise the founder on privacy, data retention, incident readiness, and enterprise security due diligence.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
+      {
+        "id": "fractional-technical-product-manager-brightscout",
+        "title": "Fractional Technical Product Manager",
+        "company": "BRIGHTSCOUT",
+        "location": "Remote / Latin America",
+        "url": "https://ats.rippling.com/brightscout/jobs/756fb6de-08e4-4afa-bc2a-7cc6962e324e",
+        "source": "Rippling",
+        "functional_role": "Product Manager",
+        "industry": "Other",
+        "commitment": "Flexible schedule tied to project needs",
+        "compensation": null,
+        "description": "Set product direction and own roadmaps and backlogs for client accounts, partnering with engineering and design to deliver the work.",
+        "posted_date": null,
+        "discovered_date": "2026-11-29"
+      },
       {
         "id": "fractional-chief-financial-officer-chief-business-officer-sereneuro-therapeutics-inc",
         "title": "Fractional Chief Financial Officer / Chief Business Officer",

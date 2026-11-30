@@ -1,9 +1,24 @@
 {
   "feed": "fractional-jobs-by-category",
   "description": "Fractional jobs grouped by functional role and industry",
-  "last_updated": "2026-11-29T07:02:11+04:00",
+  "last_updated": "2026-11-30T07:02:09+04:00",
   "by_functional_role": {
     "CFO": [
+      {
+        "id": "fractional-cfo-malengo-malengo",
+        "title": "Fractional CFO – Malengo",
+        "company": "Malengo",
+        "location": "Remote / availability for meetings 8 a.m.–12 p.m. ET",
+        "url": "https://globaldevincubator.org/jobs/fractional-cfo-malengo/",
+        "source": "Global Development Incubator",
+        "functional_role": "CFO",
+        "industry": "Other",
+        "commitment": "2–3 days/week initially; six-month term",
+        "compensation": "Fees agreed with selected candidate",
+        "description": "Lead audit preparation, cross-border compliance, financial controls and forecasting. Work directly with Malengo’s CEO and Finance Director.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
       {
         "id": "fractional-cfo-latentworlds",
         "title": "Fractional CFO",
@@ -847,6 +862,21 @@
     ],
     "CMO": [
       {
+        "id": "fractional-chief-marketing-officer-independent-consultant-equity-based-dryvway",
+        "title": "Fractional Chief Marketing Officer (Independent Consultant, Equity-Based)",
+        "company": "Dryvway",
+        "location": "Hybrid / San Francisco Bay Area, CA",
+        "url": "https://wellfound.com/jobs/5135308-fractional-chief-marketing-officer-independent-consultant-equity-based",
+        "source": "Wellfound",
+        "functional_role": "CMO",
+        "industry": "Consumer",
+        "commitment": "Initial six-month term; flexible schedule",
+        "compensation": "Equity only during initial term; no cash fee",
+        "description": "Build a 2027 growth and marketing plan for a peer-to-peer parking marketplace, then advise the founders on execution, positioning and acquisition.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
+      {
         "title": "Fractional Chief Marketing Officer",
         "company": "Huble",
         "location": "Remote / Cape Town, Western Cape, South Africa",
@@ -1137,6 +1167,36 @@
       }
     ],
     "CTO": [
+      {
+        "id": "founding-cto-ai-marketplace-platform-fractional-path-to-full-time-oribah",
+        "title": "Founding CTO – AI Marketplace Platform (Fractional, path to Full-time)",
+        "company": "Oribah",
+        "location": "Hybrid / Bengaluru, or remote / US, GCC, India",
+        "url": "https://wellfound.com/jobs/5137665-founding-cto-ai-marketplace-platform-fractional-path-to-full-time",
+        "source": "Wellfound",
+        "functional_role": "CTO",
+        "industry": "AI/ML",
+        "commitment": "10–20 hours/week initially",
+        "compensation": "Salary plus founding equity",
+        "description": "Own architecture and take an experiential-travel marketplace from pilot to launch. Lead the build partner and hire the founding engineering team.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
+      {
+        "id": "fractional-cto-us-healthcare-fx31-labs-ahmedabad",
+        "title": "Fractional CTO (US Healthcare)",
+        "company": "Fx31 Labs Ahmedabad",
+        "location": "Remote / India",
+        "url": "https://wellfound.com/jobs/5138008-fractional-cto-us-healthcare",
+        "source": "Wellfound",
+        "functional_role": "CTO",
+        "industry": "HealthTech",
+        "commitment": "Part-time per role description",
+        "compensation": "No equity",
+        "description": "Lead healthcare technology strategy, guide Azure architecture and AI initiatives, and mentor engineering teams.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
       {
         "title": "Fractional CTO & Technical Architect",
         "company": "Startupbricks",
@@ -3022,6 +3082,36 @@
       }
     ],
     "HR": [
+      {
+        "id": "head-of-people-jotpsych",
+        "title": "Head of People",
+        "company": "JotPsych",
+        "location": "Hybrid / Brooklyn Navy Yard, New York",
+        "url": "https://jotpsych.com/careers-head-of-people",
+        "source": "JotPsych",
+        "functional_role": "HR",
+        "industry": "HealthTech",
+        "commitment": "10–30 hours/week",
+        "compensation": "$45–$60/hour",
+        "description": "Build recruiting, onboarding, training and retention practices for a behavioral health software company. The fractional option focuses primarily on hiring.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
+      {
+        "id": "recruiter-jotpsych",
+        "title": "Recruiter",
+        "company": "JotPsych",
+        "location": "Hybrid / Brooklyn Navy Yard, New York",
+        "url": "https://jotpsych.com/careers-recruiter",
+        "source": "JotPsych",
+        "functional_role": "HR",
+        "industry": "HealthTech",
+        "commitment": "10–30 hours/week",
+        "compensation": "$38–$51/hour",
+        "description": "Source and screen candidates, coordinate interviews, and manage recruiting pipelines for a behavioral health software company.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
       {
         "title": "Interim Head of People",
         "company": "Basis Technologies",
@@ -7074,6 +7164,21 @@
   "by_industry": {
     "AI/ML": [
       {
+        "id": "founding-cto-ai-marketplace-platform-fractional-path-to-full-time-oribah",
+        "title": "Founding CTO – AI Marketplace Platform (Fractional, path to Full-time)",
+        "company": "Oribah",
+        "location": "Hybrid / Bengaluru, or remote / US, GCC, India",
+        "url": "https://wellfound.com/jobs/5137665-founding-cto-ai-marketplace-platform-fractional-path-to-full-time",
+        "source": "Wellfound",
+        "functional_role": "CTO",
+        "industry": "AI/ML",
+        "commitment": "10–20 hours/week initially",
+        "compensation": "Salary plus founding equity",
+        "description": "Own architecture and take an experiential-travel marketplace from pilot to launch. Lead the build partner and hire the founding engineering team.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
+      {
         "id": "fractional-cfo-latentworlds",
         "title": "Fractional CFO",
         "company": "LatentWorlds",
@@ -7977,6 +8082,21 @@
       }
     ],
     "Consumer": [
+      {
+        "id": "fractional-chief-marketing-officer-independent-consultant-equity-based-dryvway",
+        "title": "Fractional Chief Marketing Officer (Independent Consultant, Equity-Based)",
+        "company": "Dryvway",
+        "location": "Hybrid / San Francisco Bay Area, CA",
+        "url": "https://wellfound.com/jobs/5135308-fractional-chief-marketing-officer-independent-consultant-equity-based",
+        "source": "Wellfound",
+        "functional_role": "CMO",
+        "industry": "Consumer",
+        "commitment": "Initial six-month term; flexible schedule",
+        "compensation": "Equity only during initial term; no cash fee",
+        "description": "Build a 2027 growth and marketing plan for a peer-to-peer parking marketplace, then advise the founders on execution, positioning and acquisition.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
       {
         "title": "Fractional General Counsel",
         "company": "Pocket",
@@ -9880,6 +10000,51 @@
     ],
     "HealthTech": [
       {
+        "id": "fractional-cto-us-healthcare-fx31-labs-ahmedabad",
+        "title": "Fractional CTO (US Healthcare)",
+        "company": "Fx31 Labs Ahmedabad",
+        "location": "Remote / India",
+        "url": "https://wellfound.com/jobs/5138008-fractional-cto-us-healthcare",
+        "source": "Wellfound",
+        "functional_role": "CTO",
+        "industry": "HealthTech",
+        "commitment": "Part-time per role description",
+        "compensation": "No equity",
+        "description": "Lead healthcare technology strategy, guide Azure architecture and AI initiatives, and mentor engineering teams.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
+      {
+        "id": "head-of-people-jotpsych",
+        "title": "Head of People",
+        "company": "JotPsych",
+        "location": "Hybrid / Brooklyn Navy Yard, New York",
+        "url": "https://jotpsych.com/careers-head-of-people",
+        "source": "JotPsych",
+        "functional_role": "HR",
+        "industry": "HealthTech",
+        "commitment": "10–30 hours/week",
+        "compensation": "$45–$60/hour",
+        "description": "Build recruiting, onboarding, training and retention practices for a behavioral health software company. The fractional option focuses primarily on hiring.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
+      {
+        "id": "recruiter-jotpsych",
+        "title": "Recruiter",
+        "company": "JotPsych",
+        "location": "Hybrid / Brooklyn Navy Yard, New York",
+        "url": "https://jotpsych.com/careers-recruiter",
+        "source": "JotPsych",
+        "functional_role": "HR",
+        "industry": "HealthTech",
+        "commitment": "10–30 hours/week",
+        "compensation": "$38–$51/hour",
+        "description": "Source and screen candidates, coordinate interviews, and manage recruiting pipelines for a behavioral health software company.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
+      {
         "title": "Fractional Head of Growth",
         "company": "Hertility",
         "location": "Remote / UK",
@@ -11158,6 +11323,21 @@
       }
     ],
     "Other": [
+      {
+        "id": "fractional-cfo-malengo-malengo",
+        "title": "Fractional CFO – Malengo",
+        "company": "Malengo",
+        "location": "Remote / availability for meetings 8 a.m.–12 p.m. ET",
+        "url": "https://globaldevincubator.org/jobs/fractional-cfo-malengo/",
+        "source": "Global Development Incubator",
+        "functional_role": "CFO",
+        "industry": "Other",
+        "commitment": "2–3 days/week initially; six-month term",
+        "compensation": "Fees agreed with selected candidate",
+        "description": "Lead audit preparation, cross-border compliance, financial controls and forecasting. Work directly with Malengo’s CEO and Finance Director.",
+        "posted_date": null,
+        "discovered_date": "2026-11-30"
+      },
       {
         "id": "fractional-product-engineer-traxintel",
         "title": "Fractional Product Engineer",

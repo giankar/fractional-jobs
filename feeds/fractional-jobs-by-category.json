@@ -1,7 +1,7 @@
 {
   "feed": "fractional-jobs-by-category",
   "description": "Fractional jobs grouped by functional role and industry",
-  "last_updated": "2026-12-03T07:01:48+04:00",
+  "last_updated": "2026-12-04T07:01:03+04:00",
   "by_functional_role": {
     "CFO": [
       {
@@ -1742,6 +1742,36 @@
     ],
     "Design": [
       {
+        "title": "Fractional Product Designer (Contract)",
+        "company": "Bark Technologies, Inc",
+        "location": "Remote / United States",
+        "url": "https://ats.rippling.com/bark-technologies-inc/jobs/78e098fb-73c5-4eb4-9b3c-b90dc5041514",
+        "source": "Rippling",
+        "functional_role": "Design",
+        "industry": "Consumer",
+        "commitment": "15–20 hours/week",
+        "compensation": "$100–$150 USD per hour",
+        "description": "Own product briefs, research, information architecture and UI for Bark Community Partners. The contract starts with a short paid pilot, followed by a 90-day engagement.",
+        "posted_date": null,
+        "id": "fractional-product-designer-contract-bark-technologies-inc",
+        "discovered_date": "2026-12-04"
+      },
+      {
+        "title": "UI/UX Designer (Fractional)",
+        "company": "Clarisix",
+        "location": "Remote / EU",
+        "url": "https://clarisix.com/careers/fractional-ui-ux-designer",
+        "source": "Clarisix Careers",
+        "functional_role": "Design",
+        "industry": "E-commerce",
+        "commitment": "A few days per week",
+        "compensation": null,
+        "description": "Design financial reporting workflows and data visualizations for an Amazon profitability platform. Own the design system and the interaction model for its AI agent.",
+        "posted_date": null,
+        "id": "ui-ux-designer-fractional-clarisix",
+        "discovered_date": "2026-12-04"
+      },
+      {
         "id": "senior-motion-designer-vibrant-emotional-health",
         "title": "Senior Motion Designer",
         "company": "Vibrant Emotional Health",
@@ -2073,6 +2103,21 @@
       }
     ],
     "Engineering": [
+      {
+        "title": "Applied AI & Computer Vision Engineer",
+        "company": "Invaraxis",
+        "location": "Remote / North America",
+        "url": "https://wellfound.com/jobs/5143199-applied-ai-computer-vision-engineer",
+        "source": "Wellfound",
+        "functional_role": "Engineering",
+        "industry": "AI/ML",
+        "commitment": "15–20 hours/week",
+        "compensation": "$40–$70 per hour (role description)",
+        "description": "Build computer vision and multimodal AI prototypes for interpreting technical documents and drawings. The initial project-based engagement may transition to a full-time founding engineering role.",
+        "posted_date": null,
+        "id": "applied-ai-computer-vision-engineer-invaraxis",
+        "discovered_date": "2026-12-04"
+      },
       {
         "id": "fractional-product-engineer-traxintel",
         "title": "Fractional Product Engineer",
@@ -3173,6 +3218,21 @@
     ],
     "HR": [
       {
+        "title": "Fractional Recruiter, Sales and Marketing",
+        "company": "Flosum",
+        "location": "Remote / United States",
+        "url": "https://jobs.workable.com/view/cwup3L2FvCBMZU9msUgNVg/remote-fractional-recruiter%2C-sales-and-marketing-in-united-states-at-flosum",
+        "source": "Workable",
+        "functional_role": "HR",
+        "industry": "SaaS",
+        "commitment": "30+ hours/week",
+        "compensation": null,
+        "description": "Source and screen candidates for commercial roles and coordinate hiring through offer. Flosum is seeking independent recruiters to support its own commercial expansion.",
+        "posted_date": "2026-09-21",
+        "id": "fractional-recruiter-sales-and-marketing-flosum",
+        "discovered_date": "2026-12-04"
+      },
+      {
         "id": "head-of-people-jotpsych",
         "title": "Head of People",
         "company": "JotPsych",
@@ -4151,6 +4211,36 @@
       }
     ],
     "Marketing": [
+      {
+        "title": "Fractional Head of Marketing",
+        "company": "oomi",
+        "location": "Remote / United Kingdom",
+        "url": "https://www.oomi.co.uk/careers/fractional-head-of-marketing",
+        "source": "oomi Careers",
+        "functional_role": "Marketing",
+        "industry": "SaaS",
+        "commitment": "2 days per week",
+        "compensation": "Competitive market rate",
+        "description": "Lead marketing strategy and execution for a membership CRM provider, focusing on qualified pipeline and managing a part-time marketing executive.",
+        "posted_date": "2026-12-02",
+        "id": "fractional-head-of-marketing-oomi",
+        "discovered_date": "2026-12-04"
+      },
+      {
+        "title": "Event Manager - Contract",
+        "company": "WalkMe",
+        "location": "Remote / Raleigh, New York City, Austin, or San Francisco",
+        "url": "https://www.walkme.com/careers/positions/event-manager-contract",
+        "source": "WalkMe Careers",
+        "functional_role": "Marketing",
+        "industry": "Enterprise",
+        "commitment": "Approximately 30 hours/week",
+        "compensation": null,
+        "description": "Plan and deliver conferences, executive gatherings and customer user groups. Own event logistics, vendor coordination and registration.",
+        "posted_date": "2026-12-01",
+        "id": "event-manager-contract-walkme",
+        "discovered_date": "2026-12-04"
+      },
       {
         "title": "Fractional Growth Manager Spain (Part-time, 20h/week)",
         "company": "Unobravo International",
@@ -7389,6 +7479,21 @@
   "by_industry": {
     "AI/ML": [
       {
+        "title": "Applied AI & Computer Vision Engineer",
+        "company": "Invaraxis",
+        "location": "Remote / North America",
+        "url": "https://wellfound.com/jobs/5143199-applied-ai-computer-vision-engineer",
+        "source": "Wellfound",
+        "functional_role": "Engineering",
+        "industry": "AI/ML",
+        "commitment": "15–20 hours/week",
+        "compensation": "$40–$70 per hour (role description)",
+        "description": "Build computer vision and multimodal AI prototypes for interpreting technical documents and drawings. The initial project-based engagement may transition to a full-time founding engineering role.",
+        "posted_date": null,
+        "id": "applied-ai-computer-vision-engineer-invaraxis",
+        "discovered_date": "2026-12-04"
+      },
+      {
         "id": "founding-cto-ai-marketplace-platform-fractional-path-to-full-time-oribah",
         "title": "Founding CTO – AI Marketplace Platform (Fractional, path to Full-time)",
         "company": "Oribah",
@@ -8308,6 +8413,21 @@
     ],
     "Consumer": [
       {
+        "title": "Fractional Product Designer (Contract)",
+        "company": "Bark Technologies, Inc",
+        "location": "Remote / United States",
+        "url": "https://ats.rippling.com/bark-technologies-inc/jobs/78e098fb-73c5-4eb4-9b3c-b90dc5041514",
+        "source": "Rippling",
+        "functional_role": "Design",
+        "industry": "Consumer",
+        "commitment": "15–20 hours/week",
+        "compensation": "$100–$150 USD per hour",
+        "description": "Own product briefs, research, information architecture and UI for Bark Community Partners. The contract starts with a short paid pilot, followed by a 90-day engagement.",
+        "posted_date": null,
+        "id": "fractional-product-designer-contract-bark-technologies-inc",
+        "discovered_date": "2026-12-04"
+      },
+      {
         "title": "Fractional Lifecycle Marketing & Customer Insights Manager",
         "company": "Huddle",
         "location": "Remote / Everywhere",
@@ -8987,6 +9107,21 @@
     ],
     "E-commerce": [
       {
+        "title": "UI/UX Designer (Fractional)",
+        "company": "Clarisix",
+        "location": "Remote / EU",
+        "url": "https://clarisix.com/careers/fractional-ui-ux-designer",
+        "source": "Clarisix Careers",
+        "functional_role": "Design",
+        "industry": "E-commerce",
+        "commitment": "A few days per week",
+        "compensation": null,
+        "description": "Design financial reporting workflows and data visualizations for an Amazon profitability platform. Own the design system and the interaction model for its AI agent.",
+        "posted_date": null,
+        "id": "ui-ux-designer-fractional-clarisix",
+        "discovered_date": "2026-12-04"
+      },
+      {
         "id": "head-of-technology-fractional-cto-free-the-sheep",
         "title": "Head of Technology (Fractional CTO)",
         "company": "Free the Sheep",
@@ -9560,6 +9695,21 @@
       }
     ],
     "Enterprise": [
+      {
+        "title": "Event Manager - Contract",
+        "company": "WalkMe",
+        "location": "Remote / Raleigh, New York City, Austin, or San Francisco",
+        "url": "https://www.walkme.com/careers/positions/event-manager-contract",
+        "source": "WalkMe Careers",
+        "functional_role": "Marketing",
+        "industry": "Enterprise",
+        "commitment": "Approximately 30 hours/week",
+        "compensation": null,
+        "description": "Plan and deliver conferences, executive gatherings and customer user groups. Own event logistics, vendor coordination and registration.",
+        "posted_date": "2026-12-01",
+        "id": "event-manager-contract-walkme",
+        "discovered_date": "2026-12-04"
+      },
       {
         "id": "fractional-sdr-jobrunr",
         "title": "Fractional SDR",
@@ -14042,6 +14192,36 @@
       }
     ],
     "SaaS": [
+      {
+        "title": "Fractional Head of Marketing",
+        "company": "oomi",
+        "location": "Remote / United Kingdom",
+        "url": "https://www.oomi.co.uk/careers/fractional-head-of-marketing",
+        "source": "oomi Careers",
+        "functional_role": "Marketing",
+        "industry": "SaaS",
+        "commitment": "2 days per week",
+        "compensation": "Competitive market rate",
+        "description": "Lead marketing strategy and execution for a membership CRM provider, focusing on qualified pipeline and managing a part-time marketing executive.",
+        "posted_date": "2026-12-02",
+        "id": "fractional-head-of-marketing-oomi",
+        "discovered_date": "2026-12-04"
+      },
+      {
+        "title": "Fractional Recruiter, Sales and Marketing",
+        "company": "Flosum",
+        "location": "Remote / United States",
+        "url": "https://jobs.workable.com/view/cwup3L2FvCBMZU9msUgNVg/remote-fractional-recruiter%2C-sales-and-marketing-in-united-states-at-flosum",
+        "source": "Workable",
+        "functional_role": "HR",
+        "industry": "SaaS",
+        "commitment": "30+ hours/week",
+        "compensation": null,
+        "description": "Source and screen candidates for commercial roles and coordinate hiring through offer. Flosum is seeking independent recruiters to support its own commercial expansion.",
+        "posted_date": "2026-09-21",
+        "id": "fractional-recruiter-sales-and-marketing-flosum",
+        "discovered_date": "2026-12-04"
+      },
       {
         "title": "Senior SEO & AEO Specialist (Part-Time) for a B2B SaaS",
         "company": "RedirHub",

@@ -1,9 +1,24 @@
 {
   "feed": "fractional-jobs-by-category",
   "description": "Fractional jobs grouped by functional role and industry",
-  "last_updated": "2026-12-05T07:01:31+04:00",
+  "last_updated": "2026-12-06T07:01:19+04:00",
   "by_functional_role": {
     "CFO": [
+      {
+        "title": "Fractional CFO",
+        "company": "Alta Advisors",
+        "location": "Remote",
+        "url": "https://altaadvisors.applytojob.com/apply/K7PeiXGhS3/Fractional-CFO",
+        "source": "JazzHR",
+        "functional_role": "CFO",
+        "industry": "Finance",
+        "commitment": null,
+        "compensation": "$175–$275/hour",
+        "description": "Lead financial strategy, forecasting, and fundraising for a portfolio of venture-backed startups, and oversee the Alta team supporting those engagements.",
+        "id": "fractional-cfo-alta-advisors",
+        "posted_date": null,
+        "discovered_date": "2026-12-06"
+      },
       {
         "title": "Part Time-Chief Financial Officer (Not a Remote Position).",
         "company": "La Pine Community Health Center",
@@ -2104,6 +2119,36 @@
     ],
     "Engineering": [
       {
+        "title": "Senior AI Consultant and Architect For Agentic Systems",
+        "company": "genieX",
+        "location": "Remote / Worldwide",
+        "url": "https://wellfound.com/jobs/4000601-senior-ai-consultant-and-architect-for-agentic-systems",
+        "source": "Wellfound",
+        "functional_role": "Engineering",
+        "industry": "AI/ML",
+        "commitment": null,
+        "compensation": "$30–$70/hour",
+        "description": "Lead business discovery and architecture for agentic AI projects. Translate stakeholder goals into system designs and guide engineering teams during delivery.",
+        "id": "senior-ai-consultant-and-architect-for-agentic-systems-geniex",
+        "posted_date": null,
+        "discovered_date": "2026-12-06"
+      },
+      {
+        "title": "Builder/Architect/Engineer Expert Consultant (Part-Time Contractor)",
+        "company": "Brain Co.",
+        "location": "Remote",
+        "url": "https://jobs.ashbyhq.com/brainco/0a5e5480-2f2d-4be9-914d-09d5c88f4f36",
+        "source": "Ashby",
+        "functional_role": "Engineering",
+        "industry": "AI/ML",
+        "commitment": "Minimum 2 hours/week for 3–4 months",
+        "compensation": null,
+        "description": "Advise the product team on U.S. building-permit workflows, test its permitting software on real submissions, and flag gaps in its output.",
+        "id": "builder-architect-engineer-expert-consultant-part-time-contractor-brain-co",
+        "posted_date": null,
+        "discovered_date": "2026-12-06"
+      },
+      {
         "title": "Product Engineer, Data Products & UX - Contract",
         "company": "Climate Cabinet",
         "location": "Remote / United States",
@@ -2522,21 +2567,6 @@
         "description": "Klizmo is hiring a fractional iOS Engineer (10-20 hrs/week, remote USA) for a 2-4 week contract engagement.",
         "posted_date": "2026-09-08",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "software-development-engineer-in-test-playstation",
-        "title": "Software Development Engineer in Test",
-        "company": "PlayStation",
-        "location": "On-site / San Mateo, CA, US",
-        "url": "https://app.welcometothejungle.com/jobs/G8oWyqrS/company",
-        "source": "GoFractional",
-        "functional_role": "Engineering",
-        "industry": "SaaS",
-        "commitment": "",
-        "compensation": "$60-$80/hr",
-        "description": "The role is for a Contract Software Development Engineer in Test at PlayStation, located in San Mateo, CA. The position offers an hourly rate of $60 - $80 and involves working with technologies such as Docker, JavaScript, Python, and Selenium. It is a mid to senior-level role, requiring in-office presence.",
-        "posted_date": "2026-09-25",
-        "discovered_date": "2026-09-26"
       }
     ],
     "Finance": [
@@ -3213,21 +3243,6 @@
         "compensation": "",
         "description": "Interim Head of Financial Planning & Analysis for Sedgwick UK, leading budgeting, forecasting and financial performance reporting.",
         "posted_date": "2026-09-08",
-        "discovered_date": "2026-09-27"
-      },
-      {
-        "id": "fractional-controller-teamshares",
-        "title": "Fractional Controller",
-        "company": "Teamshares",
-        "location": "Hybrid / San Antonio, TX, USA",
-        "url": "https://jobs.lever.co/teamshares/04f0e3c6-5824-4977-8164-5d9f8e6143c7",
-        "source": "Teamshares Lever",
-        "functional_role": "Finance",
-        "industry": "Other",
-        "commitment": "Contract",
-        "compensation": "",
-        "description": "Fractional controller for Teamshares network companies via MGR Accounting Recruiters, on a hybrid contract basis in San Antonio.",
-        "posted_date": "",
         "discovered_date": "2026-09-27"
       }
     ],
@@ -5575,24 +5590,24 @@
         "description": "12-month FTC managing marketing campaigns, brand strategy and commercial projects at The Adaptavist Group in the Atlassian ecosystem; remote from the UK, maternity cover.",
         "posted_date": "2026-09-10",
         "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "communications-director-contractor-identity-digital",
-        "title": "Communications Director (Contractor)",
-        "company": "Identity Digital",
-        "location": "Remote / USA (select states)",
-        "url": "https://identitydigital.hrmdirect.com/employment/view.php?jbsrc=1014&location=ec527027-bc15-6f1e-e41a-1ab7b68f2a69&req=3802318",
-        "source": "GoFractional",
-        "functional_role": "Marketing",
-        "industry": "SaaS",
-        "commitment": "",
-        "compensation": "Monthly retainer; $165,000–$185,000 annualized upon conversion",
-        "description": "Contractor communications director for Identity Digital Innovation Labs, building the category narrative and media engine for DNSid, an agentic-internet identity layer.",
-        "posted_date": "2026-09-01",
-        "discovered_date": "2026-09-27"
       }
     ],
     "Operations": [
+      {
+        "title": "Fractional Operating Partner / Strategic Advisor — Exit Experience a Plus",
+        "company": "NyneCom",
+        "location": "Remote / Canada, United States, United Kingdom",
+        "url": "https://wellfound.com/jobs/4602532-fractional-operating-partner-strategic-advisor-exit-experience-a-plus",
+        "source": "Wellfound",
+        "functional_role": "Operations",
+        "industry": "Other",
+        "commitment": null,
+        "compensation": "$200k–$280k; 10% equity listed",
+        "description": "Advise the founder on growth, leadership, and operating structure. Review client growth plans and mentor operations managers.",
+        "id": "fractional-operating-partner-strategic-advisor-exit-experience-a-plus-nynecom",
+        "posted_date": null,
+        "discovered_date": "2026-12-06"
+      },
       {
         "title": "Project Manager",
         "company": "BRAINS",
@@ -6856,39 +6871,24 @@
         "description": "12-month fixed-term contract Head of Research at Moonpig covering maternity leave, working two days per week in the London office.",
         "posted_date": "2026-09-11",
         "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "ai-enabled-product-manager-future-works",
-        "title": "AI-Enabled Product Manager",
-        "company": "Future Works",
-        "location": "Remote",
-        "url": "https://jobs.ashbyhq.com/futureworks/ed7b1346-9368-4ae2-bdce-a101562172c1",
-        "source": "GoFractional",
-        "functional_role": "Product Manager",
-        "industry": "AI/ML",
-        "commitment": "",
-        "compensation": "",
-        "description": "AI-enabled product manager for Future Works, owning product development that embeds AI capabilities across the portfolio.",
-        "posted_date": "2026-09-03",
-        "discovered_date": "2026-09-27"
-      },
-      {
-        "id": "senior-product-manager-e1",
-        "title": "Interim Senior Product Manager",
-        "company": "E1",
-        "location": "Hybrid / Richmond, UK",
-        "url": "https://jobs.workable.com/view/mJP8WNrxXXXZS1Q9QpYTay/hybrid-senior-product-manager-(6-month-fixed-term---parental-leave-cover)-in-richmond-at-e1",
-        "source": "GoFractional",
-        "functional_role": "Product Manager",
-        "industry": "SaaS",
-        "commitment": "6-month fixed-term (parental leave cover)",
-        "compensation": "",
-        "description": "Interim senior product manager for E1, a 6-month fixed-term parental leave cover on a hybrid basis in Richmond, UK.",
-        "posted_date": "2026-09-01",
-        "discovered_date": "2026-09-27"
       }
     ],
     "Sales": [
+      {
+        "title": "Founding Chief Revenue Officer (CRO) — SaaS Startup",
+        "company": "NexExec",
+        "location": "Remote / United States",
+        "url": "https://wellfound.com/jobs/5067479-founding-chief-revenue-officer-cro-saas-startup",
+        "source": "Wellfound",
+        "functional_role": "Sales",
+        "industry": "SaaS",
+        "commitment": "May start on a fractional or part-time basis",
+        "compensation": "0.5%–2.0% equity; no base salary at this stage",
+        "description": "Build the revenue and go-to-market function for a pre-launch executive hiring marketplace, including early sales, partnerships, and pricing.",
+        "id": "founding-chief-revenue-officer-cro-saas-startup-nexexec",
+        "posted_date": null,
+        "discovered_date": "2026-12-06"
+      },
       {
         "title": "Fractional B2B GTM Lead",
         "company": "Lynx Educate",
@@ -7538,6 +7538,36 @@
   },
   "by_industry": {
     "AI/ML": [
+      {
+        "title": "Senior AI Consultant and Architect For Agentic Systems",
+        "company": "genieX",
+        "location": "Remote / Worldwide",
+        "url": "https://wellfound.com/jobs/4000601-senior-ai-consultant-and-architect-for-agentic-systems",
+        "source": "Wellfound",
+        "functional_role": "Engineering",
+        "industry": "AI/ML",
+        "commitment": null,
+        "compensation": "$30–$70/hour",
+        "description": "Lead business discovery and architecture for agentic AI projects. Translate stakeholder goals into system designs and guide engineering teams during delivery.",
+        "id": "senior-ai-consultant-and-architect-for-agentic-systems-geniex",
+        "posted_date": null,
+        "discovered_date": "2026-12-06"
+      },
+      {
+        "title": "Builder/Architect/Engineer Expert Consultant (Part-Time Contractor)",
+        "company": "Brain Co.",
+        "location": "Remote",
+        "url": "https://jobs.ashbyhq.com/brainco/0a5e5480-2f2d-4be9-914d-09d5c88f4f36",
+        "source": "Ashby",
+        "functional_role": "Engineering",
+        "industry": "AI/ML",
+        "commitment": "Minimum 2 hours/week for 3–4 months",
+        "compensation": null,
+        "description": "Advise the product team on U.S. building-permit workflows, test its permitting software on real submissions, and flag gaps in its output.",
+        "id": "builder-architect-engineer-expert-consultant-part-time-contractor-brain-co",
+        "posted_date": null,
+        "discovered_date": "2026-12-06"
+      },
       {
         "title": "Counsel, Compute Markets",
         "company": "Stoa",
@@ -8286,21 +8316,6 @@
         "compensation": "",
         "description": "Senior sourcer (contract-to-hire) for Armada, building talent pipelines across edge computing and AI infrastructure teams.",
         "posted_date": "2026-09-04",
-        "discovered_date": "2026-09-27"
-      },
-      {
-        "id": "ai-enabled-product-manager-future-works",
-        "title": "AI-Enabled Product Manager",
-        "company": "Future Works",
-        "location": "Remote",
-        "url": "https://jobs.ashbyhq.com/futureworks/ed7b1346-9368-4ae2-bdce-a101562172c1",
-        "source": "GoFractional",
-        "functional_role": "Product Manager",
-        "industry": "AI/ML",
-        "commitment": "",
-        "compensation": "",
-        "description": "AI-enabled product manager for Future Works, owning product development that embeds AI capabilities across the portfolio.",
-        "posted_date": "2026-09-03",
         "discovered_date": "2026-09-27"
       }
     ],
@@ -10598,6 +10613,23 @@
         "discovered_date": "2026-09-28"
       }
     ],
+    "Finance": [
+      {
+        "title": "Fractional CFO",
+        "company": "Alta Advisors",
+        "location": "Remote",
+        "url": "https://altaadvisors.applytojob.com/apply/K7PeiXGhS3/Fractional-CFO",
+        "source": "JazzHR",
+        "functional_role": "CFO",
+        "industry": "Finance",
+        "commitment": null,
+        "compensation": "$175–$275/hour",
+        "description": "Lead financial strategy, forecasting, and fundraising for a portfolio of venture-backed startups, and oversee the Alta team supporting those engagements.",
+        "id": "fractional-cfo-alta-advisors",
+        "posted_date": null,
+        "discovered_date": "2026-12-06"
+      }
+    ],
     "HealthTech": [
       {
         "title": "Fractional CMO (part-time, equity-first)",
@@ -11968,6 +12000,21 @@
       }
     ],
     "Other": [
+      {
+        "title": "Fractional Operating Partner / Strategic Advisor — Exit Experience a Plus",
+        "company": "NyneCom",
+        "location": "Remote / Canada, United States, United Kingdom",
+        "url": "https://wellfound.com/jobs/4602532-fractional-operating-partner-strategic-advisor-exit-experience-a-plus",
+        "source": "Wellfound",
+        "functional_role": "Operations",
+        "industry": "Other",
+        "commitment": null,
+        "compensation": "$200k–$280k; 10% equity listed",
+        "description": "Advise the founder on growth, leadership, and operating structure. Review client growth plans and mentor operations managers.",
+        "id": "fractional-operating-partner-strategic-advisor-exit-experience-a-plus-nynecom",
+        "posted_date": null,
+        "discovered_date": "2026-12-06"
+      },
       {
         "title": "Project Manager",
         "company": "BRAINS",
@@ -14157,21 +14204,6 @@
         "description": "Hybrid interim Controller engagement at an established manufacturing organisation in Hartford, WI, leading the U.S. accounting function and reporting directly to the CFO.",
         "posted_date": "2026-09-24",
         "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-controller-teamshares",
-        "title": "Fractional Controller",
-        "company": "Teamshares",
-        "location": "Hybrid / San Antonio, TX, USA",
-        "url": "https://jobs.lever.co/teamshares/04f0e3c6-5824-4977-8164-5d9f8e6143c7",
-        "source": "Teamshares Lever",
-        "functional_role": "Finance",
-        "industry": "Other",
-        "commitment": "Contract",
-        "compensation": "",
-        "description": "Fractional controller for Teamshares network companies via MGR Accounting Recruiters, on a hybrid contract basis in San Antonio.",
-        "posted_date": "",
-        "discovered_date": "2026-09-27"
       }
     ],
     "Real Estate": [
@@ -14312,6 +14344,21 @@
       }
     ],
     "SaaS": [
+      {
+        "title": "Founding Chief Revenue Officer (CRO) — SaaS Startup",
+        "company": "NexExec",
+        "location": "Remote / United States",
+        "url": "https://wellfound.com/jobs/5067479-founding-chief-revenue-officer-cro-saas-startup",
+        "source": "Wellfound",
+        "functional_role": "Sales",
+        "industry": "SaaS",
+        "commitment": "May start on a fractional or part-time basis",
+        "compensation": "0.5%–2.0% equity; no base salary at this stage",
+        "description": "Build the revenue and go-to-market function for a pre-launch executive hiring marketplace, including early sales, partnerships, and pricing.",
+        "id": "founding-chief-revenue-officer-cro-saas-startup-nexexec",
+        "posted_date": null,
+        "discovered_date": "2026-12-06"
+      },
       {
         "title": "Fractional Head of Marketing",
         "company": "oomi",
@@ -15016,51 +15063,6 @@
         "description": "12-month FTC managing marketing campaigns, brand strategy and commercial projects at The Adaptavist Group in the Atlassian ecosystem; remote from the UK, maternity cover.",
         "posted_date": "2026-09-10",
         "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "senior-product-manager-e1",
-        "title": "Interim Senior Product Manager",
-        "company": "E1",
-        "location": "Hybrid / Richmond, UK",
-        "url": "https://jobs.workable.com/view/mJP8WNrxXXXZS1Q9QpYTay/hybrid-senior-product-manager-(6-month-fixed-term---parental-leave-cover)-in-richmond-at-e1",
-        "source": "GoFractional",
-        "functional_role": "Product Manager",
-        "industry": "SaaS",
-        "commitment": "6-month fixed-term (parental leave cover)",
-        "compensation": "",
-        "description": "Interim senior product manager for E1, a 6-month fixed-term parental leave cover on a hybrid basis in Richmond, UK.",
-        "posted_date": "2026-09-01",
-        "discovered_date": "2026-09-27"
-      },
-      {
-        "id": "communications-director-contractor-identity-digital",
-        "title": "Communications Director (Contractor)",
-        "company": "Identity Digital",
-        "location": "Remote / USA (select states)",
-        "url": "https://identitydigital.hrmdirect.com/employment/view.php?jbsrc=1014&location=ec527027-bc15-6f1e-e41a-1ab7b68f2a69&req=3802318",
-        "source": "GoFractional",
-        "functional_role": "Marketing",
-        "industry": "SaaS",
-        "commitment": "",
-        "compensation": "Monthly retainer; $165,000–$185,000 annualized upon conversion",
-        "description": "Contractor communications director for Identity Digital Innovation Labs, building the category narrative and media engine for DNSid, an agentic-internet identity layer.",
-        "posted_date": "2026-09-01",
-        "discovered_date": "2026-09-27"
-      },
-      {
-        "id": "software-development-engineer-in-test-playstation",
-        "title": "Software Development Engineer in Test",
-        "company": "PlayStation",
-        "location": "On-site / San Mateo, CA, US",
-        "url": "https://app.welcometothejungle.com/jobs/G8oWyqrS/company",
-        "source": "GoFractional",
-        "functional_role": "Engineering",
-        "industry": "SaaS",
-        "commitment": "",
-        "compensation": "$60-$80/hr",
-        "description": "The role is for a Contract Software Development Engineer in Test at PlayStation, located in San Mateo, CA. The position offers an hourly rate of $60 - $80 and involves working with technologies such as Docker, JavaScript, Python, and Selenium. It is a mid to senior-level role, requiring in-office presence.",
-        "posted_date": "2026-09-25",
-        "discovered_date": "2026-09-26"
       }
     ]
   }

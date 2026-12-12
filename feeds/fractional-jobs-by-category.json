@@ -1,7 +1,7 @@
 {
   "feed": "fractional-jobs-by-category",
   "description": "Fractional jobs grouped by functional role and industry",
-  "last_updated": "2026-12-11T07:01:41+04:00",
+  "last_updated": "2026-12-12T07:02:29+04:00",
   "by_functional_role": {
     "CFO": [
       {
@@ -768,96 +768,6 @@
         "description": "Remote, contract-based fractional CFO role with a satellite IoT operator, providing strategic financial leadership across planning, reporting, and fundraising.",
         "posted_date": "2026-09-27",
         "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-vessel-advisors-67d95",
-        "title": "Fractional CFO - Law Firm (Litigation Funding Experience)",
-        "company": "Vessel Advisors",
-        "location": "Remote",
-        "url": "https://www.linkedin.com/jobs/view/fractional-cfo-law-firm-litigation-funding-experience-at-vessel-advisors-4472033341",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Other",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$150-$300/hr",
-        "description": "Fractional CFO seat supporting a multi-office law firm building its finance function from the ground up, focused on litigation-funding cash flow, partner reporting, and financial controls.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-trampetti",
-        "title": "Fractional CFO & Controller (Construction)",
-        "company": "Trampetti",
-        "location": "Remote",
-        "url": "https://www.linkedin.com/jobs/view/fractional-cfo-controller-construction-at-trampetti-4472024082",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Real Estate",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$150-$300/hr",
-        "description": "Fractional CFO and Controller role providing executive financial leadership and hands-on accounting for a construction and environmental remediation client, covering WIP oversight, monthly close, JV accounting, and cash-flow strategy.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-rsm-us-llp",
-        "title": "Financial Consulting Managing Director - Interim Staffing",
-        "company": "RSM US LLP",
-        "location": "On-site / Denver, CO",
-        "url": "https://www.linkedin.com/jobs/view/financial-consulting-managing-director-interim-staffing-at-rsm-us-llp-4470751495",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Other",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$150-$300/hr",
-        "description": "RSM's Financial Consulting practice is seeking an experienced finance executive to serve as Interim CFO for middle-market, closely held or family-owned businesses navigating transitions, restructuring, or rapid growth.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-cognisant",
-        "title": "Interim Head of Finance / Finance Director",
-        "company": "Cognisant",
-        "location": "Hybrid / Cornwall, UK",
-        "url": "https://uk.linkedin.com/jobs/view/interim-head-of-finance-finance-director-at-cognisant-4472023806",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Real Estate",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$150-$300/hr",
-        "description": "Hybrid interim finance leadership role with a residential property development business in Cornwall, combining strategic planning, cash flow management, governance and stakeholder engagement on a rolling three-month contract.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-cfs-ea5d8",
-        "title": "Chief Financial Officer (CFO) – Part-Time",
-        "company": "CFS",
-        "location": "On-site / Portland, OR",
-        "url": "https://www.linkedin.com/jobs/view/chief-financial-officer-cfo-%E2%80%93-part-time-at-cfs-4470192007",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Other",
-        "commitment": "Fractional contract",
-        "compensation": "$46.40-$55.20/hr",
-        "description": "Part-time fractional CFO opportunity with a regional community services non-profit in Portland, Oregon, providing hands-on financial leadership including grant management, audit oversight, and board reporting.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-cfs-9baa1",
-        "title": "Interim CFO / Director of Finance",
-        "company": "CFS",
-        "location": "Hybrid / Portland, OR",
-        "url": "https://www.linkedin.com/jobs/view/interim-cfo-director-of-finance-at-cfs-4470181289",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Other",
-        "commitment": "Fractional contract",
-        "compensation": "$80-$90/hr",
-        "description": "Interim CFO engagement with a well-established Portland organisation to assess and strengthen the accounting function, coach the existing Controller, and recommend process and staffing improvements.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
       }
     ],
     "CMO": [
@@ -1074,6 +984,36 @@
     ],
     "COO": [
       {
+        "title": "Fractional Chief Operating Officer",
+        "company": "Soundspace",
+        "location": "Remote / flexible; Indianapolis, IN preferred",
+        "url": "https://soundspace.co/careers/fractional-chief-operating-officer",
+        "source": "Soundspace",
+        "functional_role": "COO",
+        "industry": "Media",
+        "commitment": null,
+        "compensation": "Equity; no traditional salary",
+        "description": "Oversee daily operations for a music-industry platform and work with the CEO on growth goals, budgeting, and cross-functional execution.",
+        "posted_date": null,
+        "id": "fractional-chief-operating-officer-soundspace",
+        "discovered_date": "2026-12-12"
+      },
+      {
+        "title": "Chief Operating Officer (Permanent or Fractional)",
+        "company": "TAINA Technology Limited",
+        "location": "Remote / UK",
+        "url": "https://www.linkedin.com/jobs/view/4497195838/",
+        "source": "FractionalJobs.io",
+        "functional_role": "COO",
+        "industry": "FinTech",
+        "commitment": null,
+        "compensation": "£900–£1,150/day (fractional)",
+        "description": "Lead operations at a regulatory technology provider and work with the CEO and board on fundraising, M&A and cross-functional execution.",
+        "posted_date": null,
+        "id": "chief-operating-officer-permanent-or-fractional-taina-technology-limited",
+        "discovered_date": "2026-12-12"
+      },
+      {
         "title": "Chief Operating Officer",
         "company": "Wykeham Strategy",
         "location": "Remote / Boston, Los Angeles, New York, San Francisco or London; potentially hybrid",
@@ -1206,21 +1146,6 @@
         "compensation": "$150-$300/hr",
         "description": "Interim Executive Director role overseeing all operations of a 64-bed assisted living community in Florence, Alabama, covering clinical quality, compliance, finance, HR, and census development.",
         "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-interim-executive-director-at-live-green-connecticut",
-        "title": "Interim Executive Director (Volunteer)",
-        "company": "Live Green Connecticut",
-        "location": "Remote",
-        "url": "https://www.linkedin.com/jobs/view/interim-executive-director-volunteer-4469610745",
-        "source": "Fractionus",
-        "functional_role": "COO",
-        "industry": "Other",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$150-$300/hr",
-        "description": "Part-time interim leadership role with a statewide Connecticut nonprofit, overseeing day-to-day operations, program delivery, and partnership development across sustainability initiatives.",
-        "posted_date": "2026-09-25",
         "discovered_date": "2026-09-28"
       }
     ],
@@ -2660,6 +2585,36 @@
       }
     ],
     "Finance": [
+      {
+        "title": "Fractional Controller",
+        "company": "Downeast Clothing",
+        "location": "Remote / US",
+        "url": "https://www.linkedin.com/jobs/view/fractional-controller-at-downeast-clothing-4498585925/",
+        "source": "FractionalJobs.io",
+        "functional_role": "Finance",
+        "industry": "Consumer",
+        "commitment": "Part-time or project-based",
+        "compensation": null,
+        "description": "Manage the general ledger, financial close, reporting and controls for a fashion retailer while supporting forecasting and cash flow management.",
+        "posted_date": null,
+        "id": "fractional-controller-downeast-clothing",
+        "discovered_date": "2026-12-12"
+      },
+      {
+        "title": "Fractional Financial Controller",
+        "company": "North American Mattress Upcycling",
+        "location": "Remote / US; Chicago area preferred",
+        "url": "https://www.linkedin.com/jobs/view/fractional-financial-controller-at-north-american-mattress-upcycling-4496957666",
+        "source": "LinkedIn",
+        "functional_role": "Finance",
+        "industry": "Consumer",
+        "commitment": "2–3 days/week for 4–6 months",
+        "compensation": null,
+        "description": "Improve financial processes and internal controls, and serve as the finance lead for ERP selection and implementation.",
+        "posted_date": null,
+        "id": "fractional-financial-controller-north-american-mattress-upcycling",
+        "discovered_date": "2026-12-12"
+      },
       {
         "title": "Bank Director & Organizer - Finance (Part Time)",
         "company": "River",
@@ -4242,6 +4197,36 @@
     ],
     "Marketing": [
       {
+        "title": "Growth Experimentation - Contractor",
+        "company": "Cofertility",
+        "location": "Remote",
+        "url": "https://job-boards.greenhouse.io/cofertility/jobs/4470569009",
+        "source": "FractionalJobs.io",
+        "functional_role": "Marketing",
+        "industry": "HealthTech",
+        "commitment": "60–100 hours/month",
+        "compensation": "$100–$130/hour",
+        "description": "Design and run acquisition experiments for a fertility and family-planning platform, measuring their impact on conversion.",
+        "posted_date": "2026-10-28",
+        "id": "growth-experimentation-contractor-cofertility",
+        "discovered_date": "2026-12-12"
+      },
+      {
+        "title": "Content Marketing Manager - Contract",
+        "company": "Lob",
+        "location": "Remote / eligible US states",
+        "url": "https://www.lob.com/careers/apply?gh_jid=8434647",
+        "source": "FractionalJobs.io",
+        "functional_role": "Marketing",
+        "industry": "SaaS",
+        "commitment": "15–20 hours/week",
+        "compensation": "$110/hour",
+        "description": "Produce B2B editorial content for a direct-mail platform and manage its editorial calendar, with a focus on search visibility and organic traffic.",
+        "posted_date": "2026-12-01",
+        "id": "content-marketing-manager-contract-lob",
+        "discovered_date": "2026-12-12"
+      },
+      {
         "title": "Fractional VP of Growth Marketing (B2B Demand Gen)",
         "company": "Learntastic",
         "location": "Remote",
@@ -5560,24 +5545,24 @@
         "description": "Fractional Head of Growth to lead revenue and customer acquisition strategy, optimise the full growth funnel, and collaborate with marketing, sales, and product teams across a flexible schedule.",
         "posted_date": "2026-09-26",
         "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-vp-growth-strategy-at-demand-spring",
-        "title": "VP, Growth Strategy Consulting (Contract)",
-        "company": "Demand Spring",
-        "location": "Remote / Canada",
-        "url": "https://ca.linkedin.com/jobs/view/vp-growth-strategy-consulting-contract-at-demand-spring-4469497850",
-        "source": "Fractionus",
-        "functional_role": "Marketing",
-        "industry": "Other",
-        "commitment": "Fractional contract",
-        "compensation": "Contract rate",
-        "description": "Fractional VP-level engagement working directly with B2B client leadership to build strategic foundations covering ICP, segmentation, positioning, messaging, and content strategy that underpin revenue marketing programmes.",
-        "posted_date": "2026-09-25",
-        "discovered_date": "2026-09-28"
       }
     ],
     "Operations": [
+      {
+        "title": "Fractional Director, Education Strategy & Programs Consultant",
+        "company": "Specialty Food Association",
+        "location": "Primarily remote; onsite in San Francisco January 14–19",
+        "url": "https://www.linkedin.com/jobs/view/fractional-director-education-strategy-programs-consultant-at-specialty-food-association-4498583825",
+        "source": "Fractionus",
+        "functional_role": "Operations",
+        "industry": "Other",
+        "commitment": "15–20 hours/week",
+        "compensation": null,
+        "description": "Guide the trade association’s year-round education strategy and help plan programming for the 2027 Summer Fancy Food Show.",
+        "posted_date": null,
+        "id": "fractional-director-education-strategy-programs-consultant-specialty-food-association",
+        "discovered_date": "2026-12-12"
+      },
       {
         "title": "Fractional Chief of Staff - Independent Contractor",
         "company": "Delegate Solutions",
@@ -6874,6 +6859,21 @@
       }
     ],
     "Sales": [
+      {
+        "title": "Fractional Sales Lead",
+        "company": "Paramint",
+        "location": "Remote / US",
+        "url": "https://paramint.ai/careers/fractional-sales-lead",
+        "source": "Paramint",
+        "functional_role": "Sales",
+        "industry": "Other",
+        "commitment": "10–20 hours/week",
+        "compensation": "$5,000/month retainer + 10% net-new revenue",
+        "description": "Build an outbound sales pipeline for a software consultancy and lead discovery, proposals and deal closing.",
+        "posted_date": null,
+        "id": "fractional-sales-lead-paramint",
+        "discovered_date": "2026-12-12"
+      },
       {
         "title": "Founding Sales Lead",
         "company": "huby",
@@ -8563,6 +8563,36 @@
     ],
     "Consumer": [
       {
+        "title": "Fractional Controller",
+        "company": "Downeast Clothing",
+        "location": "Remote / US",
+        "url": "https://www.linkedin.com/jobs/view/fractional-controller-at-downeast-clothing-4498585925/",
+        "source": "FractionalJobs.io",
+        "functional_role": "Finance",
+        "industry": "Consumer",
+        "commitment": "Part-time or project-based",
+        "compensation": null,
+        "description": "Manage the general ledger, financial close, reporting and controls for a fashion retailer while supporting forecasting and cash flow management.",
+        "posted_date": null,
+        "id": "fractional-controller-downeast-clothing",
+        "discovered_date": "2026-12-12"
+      },
+      {
+        "title": "Fractional Financial Controller",
+        "company": "North American Mattress Upcycling",
+        "location": "Remote / US; Chicago area preferred",
+        "url": "https://www.linkedin.com/jobs/view/fractional-financial-controller-at-north-american-mattress-upcycling-4496957666",
+        "source": "LinkedIn",
+        "functional_role": "Finance",
+        "industry": "Consumer",
+        "commitment": "2–3 days/week for 4–6 months",
+        "compensation": null,
+        "description": "Improve financial processes and internal controls, and serve as the finance lead for ERP selection and implementation.",
+        "posted_date": null,
+        "id": "fractional-financial-controller-north-american-mattress-upcycling",
+        "discovered_date": "2026-12-12"
+      },
+      {
         "title": "Fractional Product Designer (Contract)",
         "company": "Bark Technologies, Inc",
         "location": "Remote / United States",
@@ -10133,6 +10163,21 @@
     ],
     "FinTech": [
       {
+        "title": "Chief Operating Officer (Permanent or Fractional)",
+        "company": "TAINA Technology Limited",
+        "location": "Remote / UK",
+        "url": "https://www.linkedin.com/jobs/view/4497195838/",
+        "source": "FractionalJobs.io",
+        "functional_role": "COO",
+        "industry": "FinTech",
+        "commitment": null,
+        "compensation": "£900–£1,150/day (fractional)",
+        "description": "Lead operations at a regulatory technology provider and work with the CEO and board on fundraising, M&A and cross-functional execution.",
+        "posted_date": null,
+        "id": "chief-operating-officer-permanent-or-fractional-taina-technology-limited",
+        "discovered_date": "2026-12-12"
+      },
+      {
         "title": "Talent Partner (Part-time)",
         "company": "Porters",
         "location": "Remote / EU; Barcelona preferred",
@@ -10554,6 +10599,21 @@
       }
     ],
     "HealthTech": [
+      {
+        "title": "Growth Experimentation - Contractor",
+        "company": "Cofertility",
+        "location": "Remote",
+        "url": "https://job-boards.greenhouse.io/cofertility/jobs/4470569009",
+        "source": "FractionalJobs.io",
+        "functional_role": "Marketing",
+        "industry": "HealthTech",
+        "commitment": "60–100 hours/month",
+        "compensation": "$100–$130/hour",
+        "description": "Design and run acquisition experiments for a fertility and family-planning platform, measuring their impact on conversion.",
+        "posted_date": "2026-10-28",
+        "id": "growth-experimentation-contractor-cofertility",
+        "discovered_date": "2026-12-12"
+      },
       {
         "title": "Fractional CTO & Lead Engineer",
         "company": "Family Room",
@@ -11532,6 +11592,21 @@
     ],
     "Media": [
       {
+        "title": "Fractional Chief Operating Officer",
+        "company": "Soundspace",
+        "location": "Remote / flexible; Indianapolis, IN preferred",
+        "url": "https://soundspace.co/careers/fractional-chief-operating-officer",
+        "source": "Soundspace",
+        "functional_role": "COO",
+        "industry": "Media",
+        "commitment": null,
+        "compensation": "Equity; no traditional salary",
+        "description": "Oversee daily operations for a music-industry platform and work with the CEO on growth goals, budgeting, and cross-functional execution.",
+        "posted_date": null,
+        "id": "fractional-chief-operating-officer-soundspace",
+        "discovered_date": "2026-12-12"
+      },
+      {
         "title": "Fractional COO",
         "company": "Viral Bangers",
         "location": "Remote",
@@ -11953,6 +12028,36 @@
       }
     ],
     "Other": [
+      {
+        "title": "Fractional Sales Lead",
+        "company": "Paramint",
+        "location": "Remote / US",
+        "url": "https://paramint.ai/careers/fractional-sales-lead",
+        "source": "Paramint",
+        "functional_role": "Sales",
+        "industry": "Other",
+        "commitment": "10–20 hours/week",
+        "compensation": "$5,000/month retainer + 10% net-new revenue",
+        "description": "Build an outbound sales pipeline for a software consultancy and lead discovery, proposals and deal closing.",
+        "posted_date": null,
+        "id": "fractional-sales-lead-paramint",
+        "discovered_date": "2026-12-12"
+      },
+      {
+        "title": "Fractional Director, Education Strategy & Programs Consultant",
+        "company": "Specialty Food Association",
+        "location": "Primarily remote; onsite in San Francisco January 14–19",
+        "url": "https://www.linkedin.com/jobs/view/fractional-director-education-strategy-programs-consultant-at-specialty-food-association-4498583825",
+        "source": "Fractionus",
+        "functional_role": "Operations",
+        "industry": "Other",
+        "commitment": "15–20 hours/week",
+        "compensation": null,
+        "description": "Guide the trade association’s year-round education strategy and help plan programming for the 2027 Summer Fancy Food Show.",
+        "posted_date": null,
+        "id": "fractional-director-education-strategy-programs-consultant-specialty-food-association",
+        "discovered_date": "2026-12-12"
+      },
       {
         "title": "Fractional Sales Representative",
         "company": "MAVAN",
@@ -14112,96 +14217,6 @@
         "description": "Part-time Finance Director role placed by Haldren, supporting a mission-driven 501(c)(3) nonprofit in Los Angeles with end-to-end accounting, board reporting, and compliance.",
         "posted_date": "2026-09-26",
         "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-vessel-advisors-67d95",
-        "title": "Fractional CFO - Law Firm (Litigation Funding Experience)",
-        "company": "Vessel Advisors",
-        "location": "Remote",
-        "url": "https://www.linkedin.com/jobs/view/fractional-cfo-law-firm-litigation-funding-experience-at-vessel-advisors-4472033341",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Other",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$150-$300/hr",
-        "description": "Fractional CFO seat supporting a multi-office law firm building its finance function from the ground up, focused on litigation-funding cash flow, partner reporting, and financial controls.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-rsm-us-llp",
-        "title": "Financial Consulting Managing Director - Interim Staffing",
-        "company": "RSM US LLP",
-        "location": "On-site / Denver, CO",
-        "url": "https://www.linkedin.com/jobs/view/financial-consulting-managing-director-interim-staffing-at-rsm-us-llp-4470751495",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Other",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$150-$300/hr",
-        "description": "RSM's Financial Consulting practice is seeking an experienced finance executive to serve as Interim CFO for middle-market, closely held or family-owned businesses navigating transitions, restructuring, or rapid growth.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-cfs-ea5d8",
-        "title": "Chief Financial Officer (CFO) – Part-Time",
-        "company": "CFS",
-        "location": "On-site / Portland, OR",
-        "url": "https://www.linkedin.com/jobs/view/chief-financial-officer-cfo-%E2%80%93-part-time-at-cfs-4470192007",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Other",
-        "commitment": "Fractional contract",
-        "compensation": "$46.40-$55.20/hr",
-        "description": "Part-time fractional CFO opportunity with a regional community services non-profit in Portland, Oregon, providing hands-on financial leadership including grant management, audit oversight, and board reporting.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-cfs-9baa1",
-        "title": "Interim CFO / Director of Finance",
-        "company": "CFS",
-        "location": "Hybrid / Portland, OR",
-        "url": "https://www.linkedin.com/jobs/view/interim-cfo-director-of-finance-at-cfs-4470181289",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Other",
-        "commitment": "Fractional contract",
-        "compensation": "$80-$90/hr",
-        "description": "Interim CFO engagement with a well-established Portland organisation to assess and strengthen the accounting function, coach the existing Controller, and recommend process and staffing improvements.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-vp-growth-strategy-at-demand-spring",
-        "title": "VP, Growth Strategy Consulting (Contract)",
-        "company": "Demand Spring",
-        "location": "Remote / Canada",
-        "url": "https://ca.linkedin.com/jobs/view/vp-growth-strategy-consulting-contract-at-demand-spring-4469497850",
-        "source": "Fractionus",
-        "functional_role": "Marketing",
-        "industry": "Other",
-        "commitment": "Fractional contract",
-        "compensation": "Contract rate",
-        "description": "Fractional VP-level engagement working directly with B2B client leadership to build strategic foundations covering ICP, segmentation, positioning, messaging, and content strategy that underpin revenue marketing programmes.",
-        "posted_date": "2026-09-25",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-interim-executive-director-at-live-green-connecticut",
-        "title": "Interim Executive Director (Volunteer)",
-        "company": "Live Green Connecticut",
-        "location": "Remote",
-        "url": "https://www.linkedin.com/jobs/view/interim-executive-director-volunteer-4469610745",
-        "source": "Fractionus",
-        "functional_role": "COO",
-        "industry": "Other",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$150-$300/hr",
-        "description": "Part-time interim leadership role with a statewide Connecticut nonprofit, overseeing day-to-day operations, program delivery, and partnership development across sustainability initiatives.",
-        "posted_date": "2026-09-25",
-        "discovered_date": "2026-09-28"
       }
     ],
     "Real Estate": [
@@ -14309,39 +14324,24 @@
         "description": "Run accounting for a real-estate credit fund and REIT subsidiary, including investor capital accounts, loan waterfalls and the annual audit.",
         "posted_date": "",
         "discovered_date": "2026-10-07"
-      },
-      {
-        "id": "fractional-cfo-at-trampetti",
-        "title": "Fractional CFO & Controller (Construction)",
-        "company": "Trampetti",
-        "location": "Remote",
-        "url": "https://www.linkedin.com/jobs/view/fractional-cfo-controller-construction-at-trampetti-4472024082",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Real Estate",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$150-$300/hr",
-        "description": "Fractional CFO and Controller role providing executive financial leadership and hands-on accounting for a construction and environmental remediation client, covering WIP oversight, monthly close, JV accounting, and cash-flow strategy.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
-      },
-      {
-        "id": "fractional-cfo-at-cognisant",
-        "title": "Interim Head of Finance / Finance Director",
-        "company": "Cognisant",
-        "location": "Hybrid / Cornwall, UK",
-        "url": "https://uk.linkedin.com/jobs/view/interim-head-of-finance-finance-director-at-cognisant-4472023806",
-        "source": "Fractionus",
-        "functional_role": "CFO",
-        "industry": "Real Estate",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$150-$300/hr",
-        "description": "Hybrid interim finance leadership role with a residential property development business in Cornwall, combining strategic planning, cash flow management, governance and stakeholder engagement on a rolling three-month contract.",
-        "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-28"
       }
     ],
     "SaaS": [
+      {
+        "title": "Content Marketing Manager - Contract",
+        "company": "Lob",
+        "location": "Remote / eligible US states",
+        "url": "https://www.lob.com/careers/apply?gh_jid=8434647",
+        "source": "FractionalJobs.io",
+        "functional_role": "Marketing",
+        "industry": "SaaS",
+        "commitment": "15–20 hours/week",
+        "compensation": "$110/hour",
+        "description": "Produce B2B editorial content for a direct-mail platform and manage its editorial calendar, with a focus on search visibility and organic traffic.",
+        "posted_date": "2026-12-01",
+        "id": "content-marketing-manager-contract-lob",
+        "discovered_date": "2026-12-12"
+      },
       {
         "title": "Fractional CFO",
         "company": "Jobscan",

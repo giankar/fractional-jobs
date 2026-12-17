@@ -1,7 +1,7 @@
 {
   "feed": "fractional-jobs-by-category",
   "description": "Fractional jobs grouped by functional role and industry",
-  "last_updated": "2026-12-16T07:02:07+04:00",
+  "last_updated": "2026-12-17T07:01:06+04:00",
   "by_functional_role": {
     "CFO": [
       {
@@ -742,6 +742,21 @@
     ],
     "CMO": [
       {
+        "id": "fractional-marketing-lead-cmo-inferrex",
+        "title": "Fractional Marketing Lead (CMO)",
+        "company": "Inferrex",
+        "location": "Remote / UK",
+        "url": "https://inferrex.com/careers/fractional-cmo",
+        "source": "Inferrex Careers",
+        "functional_role": "CMO",
+        "industry": "Enterprise",
+        "commitment": "Part-time; flexible hours",
+        "compensation": "0.5–2% equity; fees deferred until funding or agreed revenue",
+        "description": "Work with the founder and sales partners to establish positioning and build demand through content, events and account-based marketing.",
+        "posted_date": "2026-12-06",
+        "discovered_date": "2026-12-17"
+      },
+      {
         "title": "Fractional CMO",
         "company": "Squad Makers",
         "location": "Madrid, Spain, or remote in Spanish-speaking Latin America",
@@ -1122,6 +1137,21 @@
       }
     ],
     "CTO": [
+      {
+        "id": "fractional-technical-lead-cto-inferrex",
+        "title": "Fractional Technical Lead (CTO)",
+        "company": "Inferrex",
+        "location": "Remote / UK",
+        "url": "https://inferrex.com/careers/fractional-cto",
+        "source": "Inferrex Careers",
+        "functional_role": "CTO",
+        "industry": "Enterprise",
+        "commitment": "Part-time; flexible hours",
+        "compensation": "0.5–2% equity; fees deferred until funding or agreed revenue",
+        "description": "Work with the founder on platform architecture, security readiness and enterprise deployments. Help set the engineering roadmap and guide early technical hires.",
+        "posted_date": "2026-12-06",
+        "discovered_date": "2026-12-17"
+      },
       {
         "title": "Fractional CTO",
         "company": "Syndicode",
@@ -2059,6 +2089,21 @@
     ],
     "Engineering": [
       {
+        "id": "vice-president-software-engineering-remote-digital-factory-inc",
+        "title": "Vice President, Software Engineering - REMOTE",
+        "company": "Digital Factory Inc.",
+        "location": "Remote / United States",
+        "url": "https://www.wellfound.com/jobs/4866654-vice-president-software-engineering-remote",
+        "source": "Wellfound",
+        "functional_role": "Engineering",
+        "industry": "Other",
+        "commitment": null,
+        "compensation": "Equity only; no salary or hourly pay",
+        "description": "Lead software engineering strategy, architecture and delivery for a location technology business. Work with the CEO and product leaders while mentoring engineers.",
+        "posted_date": null,
+        "discovered_date": "2026-12-17"
+      },
+      {
         "title": "Founding Engineer & Technical Lead",
         "company": "Olli Technologies",
         "location": "Remote / United States",
@@ -2537,24 +2582,24 @@
         "description": "The role is for a Contract Senior AI Engineer at AND Digital in Leeds, UK. It involves a 12-month contract focusing on building and maintaining an automated AI Developer Experience platform using Terraform on Microsoft Azure. Responsibilities include automating infrastructure provisioning, integrati",
         "posted_date": "2026-09-11",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "fractional-ios-engineer-klizmo",
-        "title": "Fractional iOS Engineer",
-        "company": "Klizmo",
-        "location": "Remote (USA only)",
-        "url": "https://wellfound.com/jobs/4683456-contract-ios-engineer-fractional-2-4-weeks",
-        "source": "FractionalJobs.io",
-        "functional_role": "Engineering",
-        "industry": "SaaS",
-        "commitment": "10-20 hrs/week",
-        "compensation": null,
-        "description": "Klizmo is hiring a fractional iOS Engineer (10-20 hrs/week, remote USA) for a 2-4 week contract engagement.",
-        "posted_date": "2026-09-08",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Finance": [
+      {
+        "id": "part-time-financial-advisor-contract-acorns",
+        "title": "Part-time Financial Advisor (Contract)",
+        "company": "Acorns",
+        "location": "Remote / United States",
+        "url": "https://jobs.ashbyhq.com/acorns/e0ee93d4-16eb-4237-94e9-099b30b77d0c",
+        "source": "Ashby",
+        "functional_role": "Finance",
+        "industry": "FinTech",
+        "commitment": "7–10 hours per week; expected duration 6 months",
+        "compensation": "$120–$150 per hour",
+        "description": "Advise the Ask Acorns product team on financial guidance, test realistic scenarios and audit responses for accuracy and clarity.",
+        "posted_date": "2026-12-09",
+        "discovered_date": "2026-12-17"
+      },
       {
         "title": "Fractional Head of Finance",
         "company": "HoriZn",
@@ -3123,21 +3168,6 @@
         "compensation": "$60-$72/hr",
         "description": "The role is for an Interim Manager, Financial Planning and Analysis (FP&A) at COBS Bread in Vancouver, Canada. It is a 6-month contract with potential for extension, focusing on budgeting, forecasting, financial reviews, strategic planning, and business partnering. The position requires strong FP&A ",
         "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "controller-block-productions",
-        "title": "Controller",
-        "company": "Block Productions",
-        "location": "Hybrid (NYC only)",
-        "url": "https://www.linkedin.com/jobs/view/4462438414",
-        "source": "FractionalJobs.io",
-        "functional_role": "Finance",
-        "industry": "Media",
-        "commitment": "8-16 hrs/week",
-        "compensation": null,
-        "description": "Block Productions is hiring a fractional Controller (8-16 hrs/week, hybrid NYC) to run accounting and financial reporting for a media production company.",
-        "posted_date": "2026-09-08",
         "discovered_date": "2026-09-29"
       }
     ],
@@ -6659,36 +6689,6 @@
         "description": "Acentra Health is hiring a fractional, part-time Medical Director (remote, CA only) to oversee clinical quality and medical policy.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "fractional-chief-medical-officer-ladder-health",
-        "title": "Fractional Chief Medical Officer",
-        "company": "Ladder Health",
-        "location": "Remote",
-        "url": "https://ladder-health.breezy.hr/p/6f4750c75ca9-fractional-chief-medical-officer-cmo",
-        "source": "FractionalJobs.io",
-        "functional_role": "Other",
-        "industry": "HealthTech",
-        "commitment": "5-10 hrs/week",
-        "compensation": null,
-        "description": "Ladder Health is hiring a fractional Chief Medical Officer (5-10 hrs/week, remote) to provide clinical leadership for a digital health company.",
-        "posted_date": "2026-09-08",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "fractional-chief-executive-officer-qubic-digital-services",
-        "title": "Fractional Chief Executive Officer",
-        "company": "Qubic Digital Services",
-        "location": "London, UK",
-        "url": "https://wellfound.com/jobs/4716177-fractional-chief-executive-officer",
-        "source": "Wellfound",
-        "functional_role": "Other",
-        "industry": "Other",
-        "commitment": null,
-        "compensation": null,
-        "description": "Qubic Digital Services is hiring a Fractional Chief Executive Officer in London via Wellfound ($40k-$60k range).",
-        "posted_date": null,
-        "discovered_date": "2026-09-29"
       }
     ],
     "Product Manager": [
@@ -6859,6 +6859,21 @@
       }
     ],
     "Sales": [
+      {
+        "id": "fractional-sales-director-target-integration",
+        "title": "Fractional Sales Director",
+        "company": "Target Integration",
+        "location": "Hybrid / field-based across Ireland and the UK",
+        "url": "https://careers.targetintegration.com/jobs/fractional-sales-director-106",
+        "source": "Target Integration Careers",
+        "functional_role": "Sales",
+        "industry": "Enterprise",
+        "commitment": "Part-time",
+        "compensation": "Negotiable daily rate",
+        "description": "Lead consultative sales for ERP, CRM and digital transformation services. Develop new business and manage the sales cycle from discovery through close.",
+        "posted_date": null,
+        "discovered_date": "2026-12-17"
+      },
       {
         "title": "Founding GTM / Sales Lead",
         "company": "Flamio",
@@ -7517,21 +7532,6 @@
         "compensation": "$80-$105/hr",
         "description": "The role is a 12-month fixed-term contract for an Accounts Payable Manager at Fora Space Limited in London. It involves leading a team, overseeing the Accounts Payable function, and driving process improvements. The position is hybrid, requiring 4 days in the office and 1 day remote.",
         "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "director-of-business-development-genezen",
-        "title": "Director of Business Development",
-        "company": "Genezen",
-        "location": "Remote (USA only)",
-        "url": "https://job-boards.greenhouse.io/genezenlabs/jobs/6174644004",
-        "source": "FractionalJobs.io",
-        "functional_role": "Sales",
-        "industry": "HealthTech",
-        "commitment": "10-20 hrs/week",
-        "compensation": null,
-        "description": "Genezen is hiring a fractional Director of Business Development (remote USA) to expand partnerships for a gene therapy CDMO.",
-        "posted_date": "2026-09-08",
         "discovered_date": "2026-09-29"
       }
     ]
@@ -9906,6 +9906,51 @@
     ],
     "Enterprise": [
       {
+        "id": "fractional-sales-director-target-integration",
+        "title": "Fractional Sales Director",
+        "company": "Target Integration",
+        "location": "Hybrid / field-based across Ireland and the UK",
+        "url": "https://careers.targetintegration.com/jobs/fractional-sales-director-106",
+        "source": "Target Integration Careers",
+        "functional_role": "Sales",
+        "industry": "Enterprise",
+        "commitment": "Part-time",
+        "compensation": "Negotiable daily rate",
+        "description": "Lead consultative sales for ERP, CRM and digital transformation services. Develop new business and manage the sales cycle from discovery through close.",
+        "posted_date": null,
+        "discovered_date": "2026-12-17"
+      },
+      {
+        "id": "fractional-technical-lead-cto-inferrex",
+        "title": "Fractional Technical Lead (CTO)",
+        "company": "Inferrex",
+        "location": "Remote / UK",
+        "url": "https://inferrex.com/careers/fractional-cto",
+        "source": "Inferrex Careers",
+        "functional_role": "CTO",
+        "industry": "Enterprise",
+        "commitment": "Part-time; flexible hours",
+        "compensation": "0.5–2% equity; fees deferred until funding or agreed revenue",
+        "description": "Work with the founder on platform architecture, security readiness and enterprise deployments. Help set the engineering roadmap and guide early technical hires.",
+        "posted_date": "2026-12-06",
+        "discovered_date": "2026-12-17"
+      },
+      {
+        "id": "fractional-marketing-lead-cmo-inferrex",
+        "title": "Fractional Marketing Lead (CMO)",
+        "company": "Inferrex",
+        "location": "Remote / UK",
+        "url": "https://inferrex.com/careers/fractional-cmo",
+        "source": "Inferrex Careers",
+        "functional_role": "CMO",
+        "industry": "Enterprise",
+        "commitment": "Part-time; flexible hours",
+        "compensation": "0.5–2% equity; fees deferred until funding or agreed revenue",
+        "description": "Work with the founder and sales partners to establish positioning and build demand through content, events and account-based marketing.",
+        "posted_date": "2026-12-06",
+        "discovered_date": "2026-12-17"
+      },
+      {
         "title": "Event Manager - Contract",
         "company": "WalkMe",
         "location": "Remote / Raleigh, New York City, Austin, or San Francisco",
@@ -10162,6 +10207,21 @@
       }
     ],
     "FinTech": [
+      {
+        "id": "part-time-financial-advisor-contract-acorns",
+        "title": "Part-time Financial Advisor (Contract)",
+        "company": "Acorns",
+        "location": "Remote / United States",
+        "url": "https://jobs.ashbyhq.com/acorns/e0ee93d4-16eb-4237-94e9-099b30b77d0c",
+        "source": "Ashby",
+        "functional_role": "Finance",
+        "industry": "FinTech",
+        "commitment": "7–10 hours per week; expected duration 6 months",
+        "compensation": "$120–$150 per hour",
+        "description": "Advise the Ask Acorns product team on financial guidance, test realistic scenarios and audit responses for accuracy and clarity.",
+        "posted_date": "2026-12-09",
+        "discovered_date": "2026-12-17"
+      },
       {
         "title": "Chief Operating Officer (Permanent or Fractional)",
         "company": "TAINA Technology Limited",
@@ -11543,36 +11603,6 @@
         "description": "Legion Health is seeking a part-time Growth Designer for a remote contract role. The position involves developing creative strategies and designing web UX to enhance patient conversion. The role requires 15–25 hours per week, with a compensation range of $50–$125 per hour.",
         "posted_date": "2026-09-26",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "fractional-chief-medical-officer-ladder-health",
-        "title": "Fractional Chief Medical Officer",
-        "company": "Ladder Health",
-        "location": "Remote",
-        "url": "https://ladder-health.breezy.hr/p/6f4750c75ca9-fractional-chief-medical-officer-cmo",
-        "source": "FractionalJobs.io",
-        "functional_role": "Other",
-        "industry": "HealthTech",
-        "commitment": "5-10 hrs/week",
-        "compensation": null,
-        "description": "Ladder Health is hiring a fractional Chief Medical Officer (5-10 hrs/week, remote) to provide clinical leadership for a digital health company.",
-        "posted_date": "2026-09-08",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "director-of-business-development-genezen",
-        "title": "Director of Business Development",
-        "company": "Genezen",
-        "location": "Remote (USA only)",
-        "url": "https://job-boards.greenhouse.io/genezenlabs/jobs/6174644004",
-        "source": "FractionalJobs.io",
-        "functional_role": "Sales",
-        "industry": "HealthTech",
-        "commitment": "10-20 hrs/week",
-        "compensation": null,
-        "description": "Genezen is hiring a fractional Director of Business Development (remote USA) to expand partnerships for a gene therapy CDMO.",
-        "posted_date": "2026-09-08",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Media": [
@@ -11995,24 +12025,24 @@
         "description": "Exient is seeking a Fractional Game Producer for a remote, contract role based in the UK. The position involves managing game development projects on a part-time basis of 20–25 hours per week. Responsibilities include overseeing project delivery, collaborating with teams, and maintaining project rep",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "controller-block-productions",
-        "title": "Controller",
-        "company": "Block Productions",
-        "location": "Hybrid (NYC only)",
-        "url": "https://www.linkedin.com/jobs/view/4462438414",
-        "source": "FractionalJobs.io",
-        "functional_role": "Finance",
-        "industry": "Media",
-        "commitment": "8-16 hrs/week",
-        "compensation": null,
-        "description": "Block Productions is hiring a fractional Controller (8-16 hrs/week, hybrid NYC) to run accounting and financial reporting for a media production company.",
-        "posted_date": "2026-09-08",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Other": [
+      {
+        "id": "vice-president-software-engineering-remote-digital-factory-inc",
+        "title": "Vice President, Software Engineering - REMOTE",
+        "company": "Digital Factory Inc.",
+        "location": "Remote / United States",
+        "url": "https://www.wellfound.com/jobs/4866654-vice-president-software-engineering-remote",
+        "source": "Wellfound",
+        "functional_role": "Engineering",
+        "industry": "Other",
+        "commitment": null,
+        "compensation": "Equity only; no salary or hourly pay",
+        "description": "Lead software engineering strategy, architecture and delivery for a location technology business. Work with the CEO and product leaders while mentoring engineers.",
+        "posted_date": null,
+        "discovered_date": "2026-12-17"
+      },
       {
         "title": "Fractional Chief Financial Officer (CFO)",
         "company": "MISSIONWELL LLC",
@@ -14247,21 +14277,6 @@
         "description": "Bloom is hiring a fractional General Counsel (24 hrs/week, hybrid Miami) to lead legal and compliance.",
         "posted_date": "2026-09-08",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "fractional-chief-executive-officer-qubic-digital-services",
-        "title": "Fractional Chief Executive Officer",
-        "company": "Qubic Digital Services",
-        "location": "London, UK",
-        "url": "https://wellfound.com/jobs/4716177-fractional-chief-executive-officer",
-        "source": "Wellfound",
-        "functional_role": "Other",
-        "industry": "Other",
-        "commitment": null,
-        "compensation": null,
-        "description": "Qubic Digital Services is hiring a Fractional Chief Executive Officer in London via Wellfound ($40k-$60k range).",
-        "posted_date": null,
-        "discovered_date": "2026-09-29"
       }
     ],
     "Real Estate": [
@@ -15045,21 +15060,6 @@
         "compensation": "$75-$110/hr",
         "description": "The role is for a Contract Project Manager at Genomics, a TechBio company in London. The position involves building and managing a delivery team for a key partnership, coordinating across various functions, and handling client-facing responsibilities. It is a six-month fixed-term contract with hybri",
         "posted_date": "2026-09-26",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "fractional-ios-engineer-klizmo",
-        "title": "Fractional iOS Engineer",
-        "company": "Klizmo",
-        "location": "Remote (USA only)",
-        "url": "https://wellfound.com/jobs/4683456-contract-ios-engineer-fractional-2-4-weeks",
-        "source": "FractionalJobs.io",
-        "functional_role": "Engineering",
-        "industry": "SaaS",
-        "commitment": "10-20 hrs/week",
-        "compensation": null,
-        "description": "Klizmo is hiring a fractional iOS Engineer (10-20 hrs/week, remote USA) for a 2-4 week contract engagement.",
-        "posted_date": "2026-09-08",
         "discovered_date": "2026-09-29"
       }
     ]

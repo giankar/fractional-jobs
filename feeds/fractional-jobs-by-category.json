@@ -1,7 +1,7 @@
 {
   "feed": "fractional-jobs-by-category",
   "description": "Fractional jobs grouped by functional role and industry",
-  "last_updated": "2026-12-22T07:01:07+04:00",
+  "last_updated": "2026-12-23T07:01:30+04:00",
   "by_functional_role": {
     "CFO": [
       {
@@ -1168,6 +1168,21 @@
     ],
     "CTO": [
       {
+        "id": "fractional-cto-legistorm",
+        "title": "Fractional CTO",
+        "company": "LegiStorm",
+        "location": "Remote / United States; Eastern Time availability",
+        "url": "https://www.linkedin.com/jobs/view/fractional-cto-at-legistorm-4502234219",
+        "source": "LinkedIn",
+        "functional_role": "CTO",
+        "industry": "Other",
+        "commitment": "10–15 hours/week",
+        "compensation": "$100–$150/hour",
+        "description": "Set the technology roadmap for a government and politics data provider, modernize its platform, and lead engineering, IT, and information security.",
+        "posted_date": null,
+        "discovered_date": "2026-12-23"
+      },
+      {
         "id": "fractional-cto-consumer-music-app-ios-node-ts-react-joinjam",
         "title": "Fractional CTO — consumer music app (iOS + Node/TS + React)",
         "company": "JoinJam",
@@ -1680,6 +1695,21 @@
     ],
     "Data": [
       {
+        "id": "fractional-vp-payer-contract-analytics-neolytix",
+        "title": "Fractional VP, Payer Contract Analytics",
+        "company": "Neolytix",
+        "location": "Remote / United States; hybrid in Chicagoland",
+        "url": "https://neolytix.applytojob.com/apply/bz72LiPrxZ/Fractional-VP-Payer-Contract-Analytics",
+        "source": "JazzHR",
+        "functional_role": "Data",
+        "industry": "Other",
+        "commitment": "Part-time",
+        "compensation": "Monthly retainer plus revenue commission and potential deal bonuses",
+        "description": "Lead the payer contract analytics practice, develop new client engagements, and oversee the analytics team’s work on rate benchmarking and reimbursement strategy.",
+        "posted_date": "2026-12-18",
+        "discovered_date": "2026-12-23"
+      },
+      {
         "title": "Chief Data Officer (Fractional)",
         "company": "RMH Compass",
         "location": "Remote / Mid-Atlantic or New England preferred",
@@ -2143,21 +2173,6 @@
         "commitment": "20 hrs/week",
         "compensation": "$110/hr",
         "description": "Shelter Devices is hiring a fractional Hardware Product Designer (20 hrs/week, hybrid SF/Bay Area) to support hardware product development.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "creative-director-the-baby-academy",
-        "title": "Creative Director",
-        "company": "The Baby Academy",
-        "location": "Hybrid (Chicago only)",
-        "url": "https://www.linkedin.com/jobs/view/4469020608",
-        "source": "FractionalJobs.io",
-        "functional_role": "Design",
-        "industry": "EdTech",
-        "commitment": "20 hrs/week",
-        "compensation": "$6K - $7K / mo",
-        "description": "The Baby Academy is hiring a fractional Creative Director (hybrid Chicago) to lead brand and creative content for a parenting education company.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
       }
@@ -2660,6 +2675,36 @@
       }
     ],
     "Finance": [
+      {
+        "id": "controller-fractional-clarity-windows-and-doors",
+        "title": "Controller (Fractional)",
+        "company": "Clarity Windows and Doors",
+        "location": "Hybrid / Dallas–Fort Worth, Texas; weekly on-site time in Coppell",
+        "url": "https://job-boards.greenhouse.io/claritywindows/jobs/4399898009",
+        "source": "Greenhouse",
+        "functional_role": "Finance",
+        "industry": "Other",
+        "commitment": "Up to 20 hours/week",
+        "compensation": "$65–$75/hour",
+        "description": "Own the month-end close, receivables, payables, and payroll for a residential window and door company. Build reporting and coordinate with the parent company’s finance team.",
+        "posted_date": null,
+        "discovered_date": "2026-12-23"
+      },
+      {
+        "id": "fractional-controller-escribers-llc",
+        "title": "Fractional Controller",
+        "company": "eScribers, LLC",
+        "location": "Remote / United States",
+        "url": "https://www.linkedin.com/jobs/view/4502247102",
+        "source": "LinkedIn",
+        "functional_role": "Finance",
+        "industry": "Other",
+        "commitment": "Part-time or project-based",
+        "compensation": null,
+        "description": "Oversee accounting, financial controls, and close processes for a transcription services company. Support budgeting, cash flow management, and audits.",
+        "posted_date": null,
+        "discovered_date": "2026-12-23"
+      },
       {
         "title": "TPA Financial Operations Consultant",
         "company": "Judi Health",
@@ -4257,6 +4302,21 @@
     ],
     "Marketing": [
       {
+        "id": "interim-marketing-director-maternity-cover-6-months-bitmovin",
+        "title": "Interim Marketing Director (Maternity Cover) - 6 months",
+        "company": "Bitmovin",
+        "location": "Remote / European time zone; Vienna or London preferred",
+        "url": "https://job-boards.greenhouse.io/embed/job_app?for=bitmovin&token=8992970002",
+        "source": "Greenhouse",
+        "functional_role": "Marketing",
+        "industry": "SaaS",
+        "commitment": "3–5 days/week",
+        "compensation": "£650–£850/day",
+        "description": "Lead Bitmovin’s marketing team during maternity leave and deliver the existing campaign, launch, and events plan. Own the budget and agency relationships, report results, and prepare the handover.",
+        "posted_date": "2026-12-18",
+        "discovered_date": "2026-12-23"
+      },
+      {
         "id": "growth-strategist-fractional-brightscout",
         "title": "Growth Strategist (Fractional)",
         "company": "BRIGHTSCOUT",
@@ -5530,36 +5590,6 @@
         "description": "Zarzaur Law is hiring a fractional Search & AI Visibility Strategist (4-6 hrs/week) to optimize brand visibility in AI-driven search results.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "creative-strategist-insurance-yeti",
-        "title": "Creative Strategist",
-        "company": "Insurance Yeti",
-        "location": "Remote",
-        "url": "https://www.linkedin.com/jobs/view/4471821709",
-        "source": "FractionalJobs.io",
-        "functional_role": "Marketing",
-        "industry": "Other",
-        "commitment": "10-20 hrs/week",
-        "compensation": null,
-        "description": "Insurance Yeti is hiring a fractional Creative Strategist (remote) to develop creative campaigns for an insurance brand.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "content-director-community-health-marketing",
-        "title": "Content Director",
-        "company": "Community Health Marketing",
-        "location": "Remote",
-        "url": "https://www.linkedin.com/jobs/view/4470979429",
-        "source": "FractionalJobs.io",
-        "functional_role": "Marketing",
-        "industry": "HealthTech",
-        "commitment": "20 hrs/week",
-        "compensation": null,
-        "description": "A community health marketing firm is hiring a fractional Content Director to lead content strategy and production remotely.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Operations": [
@@ -6296,36 +6326,6 @@
         "compensation": "$75-$120/hr",
         "description": "The role is a 6-month contract position with the potential to convert to full-time. It involves managing early-career recruitment programs, focusing on diversity and inclusion, and building relationships with universities. The position is based in London and requires up to 20% travel.",
         "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "business-analyst-prolific",
-        "title": "Business Analyst",
-        "company": "Prolific",
-        "location": "New York, NY, United States",
-        "url": "https://app.welcometothejungle.com/jobs/7369CMLD",
-        "source": "GoFractional",
-        "functional_role": "Operations",
-        "industry": "AI/ML",
-        "commitment": null,
-        "compensation": "$77-$95/hr",
-        "description": "The role is for a Contract Business Analyst at Prolific, a marketplace and data analysis company. The position is hybrid, based in New York, and involves working on AI projects, creating visual maps, and improving processes. It's a 3-month fixed-term contract with potential for extension.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "vm-manager-eu-charlotte-tilbury",
-        "title": "VM Manager - EU",
-        "company": "Charlotte Tilbury",
-        "location": "London, England, United Kingdom",
-        "url": "https://jobs.workable.com/view/3p4huNjPuLMX3tgo2ngheU/hybrid-vm-manager---eu-(fixed-term-contract)-in-london-at-charlotte-tilbury",
-        "source": "GoFractional",
-        "functional_role": "Operations",
-        "industry": "Other",
-        "commitment": null,
-        "compensation": "$90-$135/hr",
-        "description": "The role is for a Contract VM Manager at Charlotte Tilbury in London, focusing on creative and experiential visual merchandising projects. It is a fixed-term contract with responsibilities including strategy execution, project management, and collaboration with internal and external partners.",
-        "posted_date": "2026-09-27",
         "discovered_date": "2026-09-29"
       }
     ],
@@ -8392,21 +8392,6 @@
         "description": "Versance.ai is hiring a fractional VP of Sales & Business Development to lead GTM remotely from Canada.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "business-analyst-prolific",
-        "title": "Business Analyst",
-        "company": "Prolific",
-        "location": "New York, NY, United States",
-        "url": "https://app.welcometothejungle.com/jobs/7369CMLD",
-        "source": "GoFractional",
-        "functional_role": "Operations",
-        "industry": "AI/ML",
-        "commitment": null,
-        "compensation": "$77-$95/hr",
-        "description": "The role is for a Contract Business Analyst at Prolific, a marketplace and data analysis company. The position is hybrid, based in New York, and involves working on AI projects, creating visual maps, and improving processes. It's a 3-month fixed-term contract with potential for extension.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Climate": [
@@ -9962,21 +9947,6 @@
         "description": "MyComputerCareer is seeking a Contract Recruiter to support recruiting efforts, particularly in sales and revenue-related roles. The role is remote, based in the U.S., and structured as an independent contractor (1099) engagement. Responsibilities in",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-10-03"
-      },
-      {
-        "id": "creative-director-the-baby-academy",
-        "title": "Creative Director",
-        "company": "The Baby Academy",
-        "location": "Hybrid (Chicago only)",
-        "url": "https://www.linkedin.com/jobs/view/4469020608",
-        "source": "FractionalJobs.io",
-        "functional_role": "Design",
-        "industry": "EdTech",
-        "commitment": "20 hrs/week",
-        "compensation": "$6K - $7K / mo",
-        "description": "The Baby Academy is hiring a fractional Creative Director (hybrid Chicago) to lead brand and creative content for a parenting education company.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Enterprise": [
@@ -11678,21 +11648,6 @@
         "description": "Kindwell Partners is hiring a fractional CFO (10-20 hrs/week, remote USA) to lead finance for a healthcare services firm.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "content-director-community-health-marketing",
-        "title": "Content Director",
-        "company": "Community Health Marketing",
-        "location": "Remote",
-        "url": "https://www.linkedin.com/jobs/view/4470979429",
-        "source": "FractionalJobs.io",
-        "functional_role": "Marketing",
-        "industry": "HealthTech",
-        "commitment": "20 hrs/week",
-        "compensation": null,
-        "description": "A community health marketing firm is hiring a fractional Content Director to lead content strategy and production remotely.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Media": [
@@ -12148,6 +12103,66 @@
       }
     ],
     "Other": [
+      {
+        "id": "controller-fractional-clarity-windows-and-doors",
+        "title": "Controller (Fractional)",
+        "company": "Clarity Windows and Doors",
+        "location": "Hybrid / Dallas–Fort Worth, Texas; weekly on-site time in Coppell",
+        "url": "https://job-boards.greenhouse.io/claritywindows/jobs/4399898009",
+        "source": "Greenhouse",
+        "functional_role": "Finance",
+        "industry": "Other",
+        "commitment": "Up to 20 hours/week",
+        "compensation": "$65–$75/hour",
+        "description": "Own the month-end close, receivables, payables, and payroll for a residential window and door company. Build reporting and coordinate with the parent company’s finance team.",
+        "posted_date": null,
+        "discovered_date": "2026-12-23"
+      },
+      {
+        "id": "fractional-vp-payer-contract-analytics-neolytix",
+        "title": "Fractional VP, Payer Contract Analytics",
+        "company": "Neolytix",
+        "location": "Remote / United States; hybrid in Chicagoland",
+        "url": "https://neolytix.applytojob.com/apply/bz72LiPrxZ/Fractional-VP-Payer-Contract-Analytics",
+        "source": "JazzHR",
+        "functional_role": "Data",
+        "industry": "Other",
+        "commitment": "Part-time",
+        "compensation": "Monthly retainer plus revenue commission and potential deal bonuses",
+        "description": "Lead the payer contract analytics practice, develop new client engagements, and oversee the analytics team’s work on rate benchmarking and reimbursement strategy.",
+        "posted_date": "2026-12-18",
+        "discovered_date": "2026-12-23"
+      },
+      {
+        "id": "fractional-cto-legistorm",
+        "title": "Fractional CTO",
+        "company": "LegiStorm",
+        "location": "Remote / United States; Eastern Time availability",
+        "url": "https://www.linkedin.com/jobs/view/fractional-cto-at-legistorm-4502234219",
+        "source": "LinkedIn",
+        "functional_role": "CTO",
+        "industry": "Other",
+        "commitment": "10–15 hours/week",
+        "compensation": "$100–$150/hour",
+        "description": "Set the technology roadmap for a government and politics data provider, modernize its platform, and lead engineering, IT, and information security.",
+        "posted_date": null,
+        "discovered_date": "2026-12-23"
+      },
+      {
+        "id": "fractional-controller-escribers-llc",
+        "title": "Fractional Controller",
+        "company": "eScribers, LLC",
+        "location": "Remote / United States",
+        "url": "https://www.linkedin.com/jobs/view/4502247102",
+        "source": "LinkedIn",
+        "functional_role": "Finance",
+        "industry": "Other",
+        "commitment": "Part-time or project-based",
+        "compensation": null,
+        "description": "Oversee accounting, financial controls, and close processes for a transcription services company. Support budgeting, cash flow management, and audits.",
+        "posted_date": null,
+        "discovered_date": "2026-12-23"
+      },
       {
         "id": "growth-strategist-fractional-brightscout",
         "title": "Growth Strategist (Fractional)",
@@ -14247,36 +14262,6 @@
         "description": "The role is a 6-month contract position with the potential to convert to full-time. It involves managing early-career recruitment programs, focusing on diversity and inclusion, and building relationships with universities. The position is based in London and requires up to 20% travel.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "creative-strategist-insurance-yeti",
-        "title": "Creative Strategist",
-        "company": "Insurance Yeti",
-        "location": "Remote",
-        "url": "https://www.linkedin.com/jobs/view/4471821709",
-        "source": "FractionalJobs.io",
-        "functional_role": "Marketing",
-        "industry": "Other",
-        "commitment": "10-20 hrs/week",
-        "compensation": null,
-        "description": "Insurance Yeti is hiring a fractional Creative Strategist (remote) to develop creative campaigns for an insurance brand.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "vm-manager-eu-charlotte-tilbury",
-        "title": "VM Manager - EU",
-        "company": "Charlotte Tilbury",
-        "location": "London, England, United Kingdom",
-        "url": "https://jobs.workable.com/view/3p4huNjPuLMX3tgo2ngheU/hybrid-vm-manager---eu-(fixed-term-contract)-in-london-at-charlotte-tilbury",
-        "source": "GoFractional",
-        "functional_role": "Operations",
-        "industry": "Other",
-        "commitment": null,
-        "compensation": "$90-$135/hr",
-        "description": "The role is for a Contract VM Manager at Charlotte Tilbury in London, focusing on creative and experiential visual merchandising projects. It is a fixed-term contract with responsibilities including strategy execution, project management, and collaboration with internal and external partners.",
-        "posted_date": "2026-09-27",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Real Estate": [
@@ -14417,6 +14402,21 @@
       }
     ],
     "SaaS": [
+      {
+        "id": "interim-marketing-director-maternity-cover-6-months-bitmovin",
+        "title": "Interim Marketing Director (Maternity Cover) - 6 months",
+        "company": "Bitmovin",
+        "location": "Remote / European time zone; Vienna or London preferred",
+        "url": "https://job-boards.greenhouse.io/embed/job_app?for=bitmovin&token=8992970002",
+        "source": "Greenhouse",
+        "functional_role": "Marketing",
+        "industry": "SaaS",
+        "commitment": "3–5 days/week",
+        "compensation": "£650–£850/day",
+        "description": "Lead Bitmovin’s marketing team during maternity leave and deliver the existing campaign, launch, and events plan. Own the budget and agency relationships, report results, and prepare the handover.",
+        "posted_date": "2026-12-18",
+        "discovered_date": "2026-12-23"
+      },
       {
         "title": "Head of Talent & Performance (Fractional) - B2B SaaS, Sales & Marketing Focus",
         "company": "Flosum",

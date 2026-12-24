@@ -571,6 +571,11 @@
       "date": "2026-12-23",
       "total_jobs": 500,
       "new_today": 5
+    },
+    {
+      "date": "2026-12-24",
+      "total_jobs": 500,
+      "new_today": 5
     }
   ]
 }

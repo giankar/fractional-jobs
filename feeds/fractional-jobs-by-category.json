@@ -1,9 +1,24 @@
 {
   "feed": "fractional-jobs-by-category",
   "description": "Fractional jobs grouped by functional role and industry",
-  "last_updated": "2026-12-23T07:01:30+04:00",
+  "last_updated": "2026-12-24T07:01:09+04:00",
   "by_functional_role": {
     "CFO": [
+      {
+        "id": "fractional-chief-financial-officer-cfo-tafelmusik",
+        "title": "Fractional Chief Financial Officer (CFO)",
+        "company": "Tafelmusik",
+        "location": "In-person or hybrid",
+        "url": "https://tafelmusik.org/about/jobs-auditions/fractional-chief-financial-officer-cfo/",
+        "source": "Tafelmusik",
+        "functional_role": "CFO",
+        "industry": "Other",
+        "commitment": "10–20 hours/week",
+        "compensation": "$90–$110/hour",
+        "description": "Lead budgeting, multi-year financial forecasting and board reporting for a baroque orchestra, and oversee financial compliance and restricted funding.",
+        "posted_date": null,
+        "discovered_date": "2026-12-24"
+      },
       {
         "id": "fractional-chief-financial-officer-glen-park-senior-living",
         "title": "Fractional Chief Financial Officer",
@@ -738,24 +753,39 @@
         "description": "Serve as fractional Head of Finance for 1-2 Shaper-backed venture startups at a time - stand up financial systems, support fundraising, and grow into a full-time CFO seat.",
         "posted_date": "2026-10-03",
         "discovered_date": "2026-10-03"
-      },
-      {
-        "id": "fractional-cfo-kindwell-partners",
-        "title": "Fractional CFO",
-        "company": "Kindwell Partners",
-        "location": "Remote (USA only)",
-        "url": "https://www.linkedin.com/jobs/view/4472466788",
-        "source": "FractionalJobs.io",
-        "functional_role": "CFO",
-        "industry": "HealthTech",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$7.5K - $12.5K / mo",
-        "description": "Kindwell Partners is hiring a fractional CFO (10-20 hrs/week, remote USA) to lead finance for a healthcare services firm.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "CMO": [
+      {
+        "id": "fractional-chief-digital-marketing-officer-mobile-apps-arcanys",
+        "title": "Fractional Chief Digital Marketing Officer (Mobile Apps)",
+        "company": "Arcanys",
+        "location": "Remote / Europe",
+        "url": "https://careers.arcanys.com/jobs/8931703-fractional-chief-digital-marketing-officer-mobile-apps",
+        "source": "Arcanys",
+        "functional_role": "CMO",
+        "industry": "Consumer",
+        "commitment": "15–20 hours/week",
+        "compensation": null,
+        "description": "Lead growth for consumer mobile apps in the Arcanys Ventures portfolio, owning acquisition, attribution, retention and monetization.",
+        "posted_date": null,
+        "discovered_date": "2026-12-24"
+      },
+      {
+        "id": "fractional-cmo-for-e-commerce-brands-with-1m-to-5m-revenue-dexfinity",
+        "title": "Fractional CMO for e-commerce brands with €1M to €5M revenue",
+        "company": "Dexfinity",
+        "location": "Remote / Slovakia or Czech Republic; client site as needed",
+        "url": "https://www.dexfinity.com/en/career-ads/fractional-cmo/",
+        "source": "Dexfinity",
+        "functional_role": "CMO",
+        "industry": "E-commerce",
+        "commitment": "30–40 hours/month per client; 3–12 months per project",
+        "compensation": "€33–€56/hour; €990–€2,240/month per client, excluding VAT",
+        "description": "Own marketing strategy and growth for e-commerce clients as a contractor to Dexfinity. Set budgets, lead client teams and suppliers, and hand over the work at the end of each engagement.",
+        "posted_date": null,
+        "discovered_date": "2026-12-24"
+      },
       {
         "title": "Fractional CMO",
         "company": "iDen2",
@@ -980,21 +1010,6 @@
         "posted_date": null,
         "id": "fractional-chief-marketing-officer-cmo-learntastic",
         "discovered_date": "2026-10-18"
-      },
-      {
-        "id": "fractional-cmo-bluesuite",
-        "title": "Fractional CMO",
-        "company": "BlueSuite",
-        "location": "Remote (USA only)",
-        "url": "https://www.linkedin.com/jobs/view/4470473763",
-        "source": "FractionalJobs.io",
-        "functional_role": "CMO",
-        "industry": "SaaS",
-        "commitment": "20 hrs/week",
-        "compensation": null,
-        "description": "BlueSuite is hiring a fractional CMO (20 hrs/week, remote USA) to own marketing strategy and demand generation.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "COO": [
@@ -2160,21 +2175,6 @@
         "description": "Blackbird Interactive is seeking a Contract Senior Technical Artist for a 7-month remote position based in Canada. The role involves bridging art and engineering, supporting artists with integration, and developing tools and workflows. Candidates mus",
         "posted_date": "2026-10-01",
         "discovered_date": "2026-10-03"
-      },
-      {
-        "id": "hardware-product-designer-shelter-devices",
-        "title": "Hardware Product Designer",
-        "company": "Shelter Devices",
-        "location": "Hybrid (SF/Bay Area only)",
-        "url": "https://app.dover.com/apply/shelterdevices/de888e9b-139f-4c30-9d05-2215f4290d52",
-        "source": "FractionalJobs.io",
-        "functional_role": "Design",
-        "industry": "HealthTech",
-        "commitment": "20 hrs/week",
-        "compensation": "$110/hr",
-        "description": "Shelter Devices is hiring a fractional Hardware Product Designer (20 hrs/week, hybrid SF/Bay Area) to support hardware product development.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Engineering": [
@@ -3939,6 +3939,21 @@
       }
     ],
     "Legal": [
+      {
+        "id": "fractional-legal-counsel-contracts-institute-for-systems-biology",
+        "title": "Fractional Legal Counsel (Contracts)",
+        "company": "Institute for Systems Biology",
+        "location": "Hybrid / Seattle, Washington",
+        "url": "https://isbscience.bamboohr.com/careers/75",
+        "source": "BambooHR",
+        "functional_role": "Legal",
+        "industry": "Other",
+        "commitment": "Part-time",
+        "compensation": "Hourly; applicants propose a rate or other fee structure",
+        "description": "Review and negotiate research and technology-transfer agreements, build contract templates and a negotiation playbook, and advise the institute’s Contracts Specialist.",
+        "posted_date": null,
+        "discovered_date": "2026-12-24"
+      },
       {
         "id": "legal-operations-and-solutions-engineer-fractional-contractor-braeburn",
         "title": "Legal Operations and Solutions Engineer (Fractional) - Contractor",
@@ -6312,21 +6327,6 @@
         "description": "Partow is hiring a fractional Operations & Logistics Manager for an onsite NYC role managing fulfillment and logistics operations.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "early-careers-program-lead-take-two-interactive",
-        "title": " Early Careers Program Lead",
-        "company": "Take Two Interactive",
-        "location": "London",
-        "url": "https://app.welcometothejungle.com/jobs/qzpR2RIt",
-        "source": "GoFractional",
-        "functional_role": "Operations",
-        "industry": "Other",
-        "commitment": null,
-        "compensation": "$75-$120/hr",
-        "description": "The role is a 6-month contract position with the potential to convert to full-time. It involves managing early-career recruitment programs, focusing on diversity and inclusion, and building relationships with universities. The position is based in London and requires up to 20% travel.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Other": [
@@ -6603,6 +6603,21 @@
     ],
     "Product Manager": [
       {
+        "id": "part-time-product-manager-octic",
+        "title": "Part-Time Product Manager",
+        "company": "Octic",
+        "location": "Remote / Americas",
+        "url": "https://octic.ai/careers/product-manager",
+        "source": "Octic",
+        "functional_role": "Product Manager",
+        "industry": "AI/ML",
+        "commitment": "10–12 hours/week",
+        "compensation": "Competitive hourly rate",
+        "description": "Own product requirements, prototypes, interface design and customer discovery for a platform that helps teams govern autonomous AI agents.",
+        "posted_date": null,
+        "discovered_date": "2026-12-24"
+      },
+      {
         "title": "Product Manager - Fractional (1-2 days per week)",
         "company": "345 Technology",
         "location": "Winchester, Hampshire; office attendance as needed",
@@ -6781,21 +6796,6 @@
         "posted_date": null,
         "id": "fractional-growth-product-manager-part-time-1099-contract-parsley-health",
         "discovered_date": "2026-10-02"
-      },
-      {
-        "id": "fractional-game-producer-exient",
-        "title": "Fractional Game Producer",
-        "company": "Exient",
-        "location": "Remote - Kings Langley, England, GBR",
-        "url": "https://exient.bamboohr.com/careers/63",
-        "source": "GoFractional",
-        "functional_role": "Product Manager",
-        "industry": "Media",
-        "commitment": "20-25 hrs/week",
-        "compensation": "$55-$110/hr",
-        "description": "Exient is seeking a Fractional Game Producer for a remote, contract role based in the UK. The position involves managing game development projects on a part-time basis of 20–25 hours per week. Responsibilities include overseeing project delivery, collaborating with teams, and maintaining project rep",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Sales": [
@@ -7538,6 +7538,21 @@
   },
   "by_industry": {
     "AI/ML": [
+      {
+        "id": "part-time-product-manager-octic",
+        "title": "Part-Time Product Manager",
+        "company": "Octic",
+        "location": "Remote / Americas",
+        "url": "https://octic.ai/careers/product-manager",
+        "source": "Octic",
+        "functional_role": "Product Manager",
+        "industry": "AI/ML",
+        "commitment": "10–12 hours/week",
+        "compensation": "Competitive hourly rate",
+        "description": "Own product requirements, prototypes, interface design and customer discovery for a platform that helps teams govern autonomous AI agents.",
+        "posted_date": null,
+        "discovered_date": "2026-12-24"
+      },
       {
         "id": "influencer-marketing-specialist-fractional-runware",
         "title": "Influencer Marketing Specialist (Fractional)",
@@ -8608,6 +8623,21 @@
     ],
     "Consumer": [
       {
+        "id": "fractional-chief-digital-marketing-officer-mobile-apps-arcanys",
+        "title": "Fractional Chief Digital Marketing Officer (Mobile Apps)",
+        "company": "Arcanys",
+        "location": "Remote / Europe",
+        "url": "https://careers.arcanys.com/jobs/8931703-fractional-chief-digital-marketing-officer-mobile-apps",
+        "source": "Arcanys",
+        "functional_role": "CMO",
+        "industry": "Consumer",
+        "commitment": "15–20 hours/week",
+        "compensation": null,
+        "description": "Lead growth for consumer mobile apps in the Arcanys Ventures portfolio, owning acquisition, attribution, retention and monetization.",
+        "posted_date": null,
+        "discovered_date": "2026-12-24"
+      },
+      {
         "id": "fractional-cto-consumer-music-app-ios-node-ts-react-joinjam",
         "title": "Fractional CTO — consumer music app (iOS + Node/TS + React)",
         "company": "JoinJam",
@@ -9331,6 +9361,21 @@
       }
     ],
     "E-commerce": [
+      {
+        "id": "fractional-cmo-for-e-commerce-brands-with-1m-to-5m-revenue-dexfinity",
+        "title": "Fractional CMO for e-commerce brands with €1M to €5M revenue",
+        "company": "Dexfinity",
+        "location": "Remote / Slovakia or Czech Republic; client site as needed",
+        "url": "https://www.dexfinity.com/en/career-ads/fractional-cmo/",
+        "source": "Dexfinity",
+        "functional_role": "CMO",
+        "industry": "E-commerce",
+        "commitment": "30–40 hours/month per client; 3–12 months per project",
+        "compensation": "€33–€56/hour; €990–€2,240/month per client, excluding VAT",
+        "description": "Own marketing strategy and growth for e-commerce clients as a contractor to Dexfinity. Set budgets, lead client teams and suppliers, and hand over the work at the end of each engagement.",
+        "posted_date": null,
+        "discovered_date": "2026-12-24"
+      },
       {
         "title": "Fractional Product Manager",
         "company": "Neuralab",
@@ -11618,36 +11663,6 @@
         "description": "Acentra Health is hiring a fractional, part-time Medical Director (remote, CA only) to oversee clinical quality and medical policy.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "hardware-product-designer-shelter-devices",
-        "title": "Hardware Product Designer",
-        "company": "Shelter Devices",
-        "location": "Hybrid (SF/Bay Area only)",
-        "url": "https://app.dover.com/apply/shelterdevices/de888e9b-139f-4c30-9d05-2215f4290d52",
-        "source": "FractionalJobs.io",
-        "functional_role": "Design",
-        "industry": "HealthTech",
-        "commitment": "20 hrs/week",
-        "compensation": "$110/hr",
-        "description": "Shelter Devices is hiring a fractional Hardware Product Designer (20 hrs/week, hybrid SF/Bay Area) to support hardware product development.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "fractional-cfo-kindwell-partners",
-        "title": "Fractional CFO",
-        "company": "Kindwell Partners",
-        "location": "Remote (USA only)",
-        "url": "https://www.linkedin.com/jobs/view/4472466788",
-        "source": "FractionalJobs.io",
-        "functional_role": "CFO",
-        "industry": "HealthTech",
-        "commitment": "10-20 hrs/week",
-        "compensation": "$7.5K - $12.5K / mo",
-        "description": "Kindwell Partners is hiring a fractional CFO (10-20 hrs/week, remote USA) to lead finance for a healthcare services firm.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Media": [
@@ -12085,24 +12100,39 @@
         "description": "Fractional account manager for influencer marketing campaigns at Viral Nation, 3-month contract via Greenhouse.",
         "posted_date": "2026-09-15",
         "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "fractional-game-producer-exient",
-        "title": "Fractional Game Producer",
-        "company": "Exient",
-        "location": "Remote - Kings Langley, England, GBR",
-        "url": "https://exient.bamboohr.com/careers/63",
-        "source": "GoFractional",
-        "functional_role": "Product Manager",
-        "industry": "Media",
-        "commitment": "20-25 hrs/week",
-        "compensation": "$55-$110/hr",
-        "description": "Exient is seeking a Fractional Game Producer for a remote, contract role based in the UK. The position involves managing game development projects on a part-time basis of 20–25 hours per week. Responsibilities include overseeing project delivery, collaborating with teams, and maintaining project rep",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Other": [
+      {
+        "id": "fractional-chief-financial-officer-cfo-tafelmusik",
+        "title": "Fractional Chief Financial Officer (CFO)",
+        "company": "Tafelmusik",
+        "location": "In-person or hybrid",
+        "url": "https://tafelmusik.org/about/jobs-auditions/fractional-chief-financial-officer-cfo/",
+        "source": "Tafelmusik",
+        "functional_role": "CFO",
+        "industry": "Other",
+        "commitment": "10–20 hours/week",
+        "compensation": "$90–$110/hour",
+        "description": "Lead budgeting, multi-year financial forecasting and board reporting for a baroque orchestra, and oversee financial compliance and restricted funding.",
+        "posted_date": null,
+        "discovered_date": "2026-12-24"
+      },
+      {
+        "id": "fractional-legal-counsel-contracts-institute-for-systems-biology",
+        "title": "Fractional Legal Counsel (Contracts)",
+        "company": "Institute for Systems Biology",
+        "location": "Hybrid / Seattle, Washington",
+        "url": "https://isbscience.bamboohr.com/careers/75",
+        "source": "BambooHR",
+        "functional_role": "Legal",
+        "industry": "Other",
+        "commitment": "Part-time",
+        "compensation": "Hourly; applicants propose a rate or other fee structure",
+        "description": "Review and negotiate research and technology-transfer agreements, build contract templates and a negotiation playbook, and advise the institute’s Contracts Specialist.",
+        "posted_date": null,
+        "discovered_date": "2026-12-24"
+      },
       {
         "id": "controller-fractional-clarity-windows-and-doors",
         "title": "Controller (Fractional)",
@@ -14247,21 +14277,6 @@
         "description": "AQL Labs is hiring a fractional Ops Continuous Improvement Lead (20 hrs/week, remote USA) to drive operational efficiency.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "early-careers-program-lead-take-two-interactive",
-        "title": " Early Careers Program Lead",
-        "company": "Take Two Interactive",
-        "location": "London",
-        "url": "https://app.welcometothejungle.com/jobs/qzpR2RIt",
-        "source": "GoFractional",
-        "functional_role": "Operations",
-        "industry": "Other",
-        "commitment": null,
-        "compensation": "$75-$120/hr",
-        "description": "The role is a 6-month contract position with the potential to convert to full-time. It involves managing early-career recruitment programs, focusing on diversity and inclusion, and building relationships with universities. The position is based in London and requires up to 20% travel.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Real Estate": [
@@ -15044,21 +15059,6 @@
         "commitment": null,
         "compensation": "$60-$120/hr",
         "description": "The role is a 12-month fixed-term contract for a Program Manager in Compliance at Fenergo, based in Dublin, Ireland. The position involves managing regulatory compliance programs, supporting contract negotiations, and working cross-functionally within a SaaS environment. It is a hybrid role with a s",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "fractional-cmo-bluesuite",
-        "title": "Fractional CMO",
-        "company": "BlueSuite",
-        "location": "Remote (USA only)",
-        "url": "https://www.linkedin.com/jobs/view/4470473763",
-        "source": "FractionalJobs.io",
-        "functional_role": "CMO",
-        "industry": "SaaS",
-        "commitment": "20 hrs/week",
-        "compensation": null,
-        "description": "BlueSuite is hiring a fractional CMO (20 hrs/week, remote USA) to own marketing strategy and demand generation.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
       }

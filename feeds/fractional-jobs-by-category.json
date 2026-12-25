@@ -1,7 +1,7 @@
 {
   "feed": "fractional-jobs-by-category",
   "description": "Fractional jobs grouped by functional role and industry",
-  "last_updated": "2026-12-24T07:01:09+04:00",
+  "last_updated": "2026-12-25T07:01:00+04:00",
   "by_functional_role": {
     "CFO": [
       {
@@ -756,6 +756,21 @@
       }
     ],
     "CMO": [
+      {
+        "title": "Fractional Chief Marketing Officer (CMO)",
+        "company": "TalnFlo",
+        "location": "Remote / United States",
+        "url": "https://app.talnflo.com/jobs/fractional-chief-marketing-officer-cmo-usuh10",
+        "source": "TalnFlo",
+        "functional_role": "CMO",
+        "industry": "SaaS",
+        "commitment": "5–10 hours/week",
+        "compensation": "Monthly retainer based on experience",
+        "description": "Lead organic acquisition and free-to-paid conversion for TalnFlo’s talent platform, and mentor the marketing coordinator who runs day-to-day execution.",
+        "posted_date": null,
+        "id": "fractional-chief-marketing-officer-cmo-talnflo",
+        "discovered_date": "2026-12-25"
+      },
       {
         "id": "fractional-chief-digital-marketing-officer-mobile-apps-arcanys",
         "title": "Fractional Chief Digital Marketing Officer (Mobile Apps)",
@@ -2657,21 +2672,6 @@
         "description": "Fractional AI architect role at SnapLogic to drive applied AI initiatives; posted via Welcome to the Jungle (direct apply).",
         "posted_date": "2026-09-29",
         "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "lead-data-engineer-commonwealth-bank-of-australia",
-        "title": "Lead Data Engineer",
-        "company": "Commonwealth Bank of Australia",
-        "location": "Sydney CBD Area",
-        "url": "https://cba.wd3.myworkdayjobs.com/commbank_careers/job/Snr-Engineering-Manager---Chapter-Lead--Data-Engineering----12-Months-Fixed-Term-Contract_REQ256031",
-        "source": "GoFractional",
-        "functional_role": "Engineering",
-        "industry": "FinTech",
-        "commitment": null,
-        "compensation": "$125-$150/hr",
-        "description": "The role is a 12-month fixed-term contract for a Lead Data Engineer at Commonwealth Bank in Sydney. It involves hands-on engineering work, leading a small team, and working with technologies like Snowflake and dbt. The position focuses on data engineering for financial crime compliance initiatives.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Finance": [
@@ -3289,21 +3289,6 @@
         "description": "Interim compliance manager (6-month FTC) at insurance fintech CFC via Pinpoint ATS.",
         "posted_date": "2026-09-15",
         "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "interim-manager-financial-planning-and-analysis-fp-a-cobs-bread",
-        "title": "Interim Manager, Financial Planning and Analysis (FP&A)",
-        "company": "COBS Bread",
-        "location": "Vancouver, British Columbia, Canada",
-        "url": "https://jobs.workable.com/view/mA8hTH1oLdyQk9qsuPnpSB/hybrid-manager%2C-financial-planning-and-analysis-(fp%26a)-(6-month-contract)-in-vancouver-at-cobs-bread",
-        "source": "GoFractional",
-        "functional_role": "Finance",
-        "industry": "Consumer",
-        "commitment": null,
-        "compensation": "$60-$72/hr",
-        "description": "The role is for an Interim Manager, Financial Planning and Analysis (FP&A) at COBS Bread in Vancouver, Canada. It is a 6-month contract with potential for extension, focusing on budgeting, forecasting, financial reviews, strategic planning, and business partnering. The position requires strong FP&A ",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "HR": [
@@ -4316,6 +4301,21 @@
       }
     ],
     "Marketing": [
+      {
+        "title": "PR & Corporate Communications Consultant (Fractional)",
+        "company": "Nest Health",
+        "location": "Remote / United States",
+        "url": "https://jobs.ashbyhq.com/nest-health/c7dac8fa-9f66-4dac-a2c8-169cb43c4320",
+        "source": "Ashby",
+        "functional_role": "Marketing",
+        "industry": "Other",
+        "commitment": "25–30 hours/month",
+        "compensation": "$145/hour",
+        "description": "Build Nest Health’s PR roadmap, pitch national and local media, and develop executive thought leadership for the family-based care provider.",
+        "posted_date": null,
+        "id": "pr-corporate-communications-consultant-fractional-nest-health",
+        "discovered_date": "2026-12-25"
+      },
       {
         "id": "interim-marketing-director-maternity-cover-6-months-bitmovin",
         "title": "Interim Marketing Director (Maternity Cover) - 6 months",
@@ -6331,6 +6331,21 @@
     ],
     "Other": [
       {
+        "title": "Fractional Business Information Security Officer (BISO), Trust and Client Security",
+        "company": "Ode with Anthropic",
+        "location": "Remote / San Francisco, CA",
+        "url": "https://jobs.ashbyhq.com/odewithanthropic/a223565b-51c9-4e93-a04e-26baf44966c3",
+        "source": "Ashby",
+        "functional_role": "Other",
+        "industry": "AI/ML",
+        "commitment": "2 days/week on average",
+        "compensation": "$250/hour",
+        "description": "Own client security questionnaires, contract reviews, and trust materials for an applied AI services company. Improve response workflows and brief leadership on customer security concerns.",
+        "posted_date": null,
+        "id": "fractional-business-information-security-officer-biso-trust-and-client-security-ode-with-anthropic",
+        "discovered_date": "2026-12-25"
+      },
+      {
         "title": "Fractional Chief Medical Officer",
         "company": "NourishedRx",
         "location": "Remote (listed in Stamford, CT)",
@@ -6584,21 +6599,6 @@
         "posted_date": "",
         "id": "it-support-specialist-remote-digital-factory-inc",
         "discovered_date": "2026-10-04"
-      },
-      {
-        "id": "medical-director-fractional-part-time-acentra-health",
-        "title": "Medical Director (Fractional, Part-Time)",
-        "company": "Acentra Health",
-        "location": "Remote (CA only)",
-        "url": "https://careers.acentra.com/jobs/6293/",
-        "source": "FractionalJobs.io",
-        "functional_role": "Other",
-        "industry": "HealthTech",
-        "commitment": "10-20 hrs/week",
-        "compensation": null,
-        "description": "Acentra Health is hiring a fractional, part-time Medical Director (remote, CA only) to oversee clinical quality and medical policy.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Product Manager": [
@@ -7538,6 +7538,21 @@
   },
   "by_industry": {
     "AI/ML": [
+      {
+        "title": "Fractional Business Information Security Officer (BISO), Trust and Client Security",
+        "company": "Ode with Anthropic",
+        "location": "Remote / San Francisco, CA",
+        "url": "https://jobs.ashbyhq.com/odewithanthropic/a223565b-51c9-4e93-a04e-26baf44966c3",
+        "source": "Ashby",
+        "functional_role": "Other",
+        "industry": "AI/ML",
+        "commitment": "2 days/week on average",
+        "compensation": "$250/hour",
+        "description": "Own client security questionnaires, contract reviews, and trust materials for an applied AI services company. Improve response workflows and brief leadership on customer security concerns.",
+        "posted_date": null,
+        "id": "fractional-business-information-security-officer-biso-trust-and-client-security-ode-with-anthropic",
+        "discovered_date": "2026-12-25"
+      },
       {
         "id": "part-time-product-manager-octic",
         "title": "Part-Time Product Manager",
@@ -9296,21 +9311,6 @@
         "description": "Part-time corporate recruiter at DTC nutrition brand Oats Overnight via UKG recruitment portal (direct apply).",
         "posted_date": "2026-09-29",
         "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "interim-manager-financial-planning-and-analysis-fp-a-cobs-bread",
-        "title": "Interim Manager, Financial Planning and Analysis (FP&A)",
-        "company": "COBS Bread",
-        "location": "Vancouver, British Columbia, Canada",
-        "url": "https://jobs.workable.com/view/mA8hTH1oLdyQk9qsuPnpSB/hybrid-manager%2C-financial-planning-and-analysis-(fp%26a)-(6-month-contract)-in-vancouver-at-cobs-bread",
-        "source": "GoFractional",
-        "functional_role": "Finance",
-        "industry": "Consumer",
-        "commitment": null,
-        "compensation": "$60-$72/hr",
-        "description": "The role is for an Interim Manager, Financial Planning and Analysis (FP&A) at COBS Bread in Vancouver, Canada. It is a 6-month contract with potential for extension, focusing on budgeting, forecasting, financial reviews, strategic planning, and business partnering. The position requires strong FP&A ",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Crypto/Web3": [
@@ -10746,21 +10746,6 @@
         "description": "Interim go-to-market recruiter at Stripe via Welcome to the Jungle (direct apply).",
         "posted_date": "2026-09-13",
         "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "lead-data-engineer-commonwealth-bank-of-australia",
-        "title": "Lead Data Engineer",
-        "company": "Commonwealth Bank of Australia",
-        "location": "Sydney CBD Area",
-        "url": "https://cba.wd3.myworkdayjobs.com/commbank_careers/job/Snr-Engineering-Manager---Chapter-Lead--Data-Engineering----12-Months-Fixed-Term-Contract_REQ256031",
-        "source": "GoFractional",
-        "functional_role": "Engineering",
-        "industry": "FinTech",
-        "commitment": null,
-        "compensation": "$125-$150/hr",
-        "description": "The role is a 12-month fixed-term contract for a Lead Data Engineer at Commonwealth Bank in Sydney. It involves hands-on engineering work, leading a small team, and working with technologies like Snowflake and dbt. The position focuses on data engineering for financial crime compliance initiatives.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "HealthTech": [
@@ -11648,21 +11633,6 @@
         "description": "HeliosX is hiring a fractional Senior Commercial Counsel for a hybrid London role covering commercial contracts and healthcare regulatory matters.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-29"
-      },
-      {
-        "id": "medical-director-fractional-part-time-acentra-health",
-        "title": "Medical Director (Fractional, Part-Time)",
-        "company": "Acentra Health",
-        "location": "Remote (CA only)",
-        "url": "https://careers.acentra.com/jobs/6293/",
-        "source": "FractionalJobs.io",
-        "functional_role": "Other",
-        "industry": "HealthTech",
-        "commitment": "10-20 hrs/week",
-        "compensation": null,
-        "description": "Acentra Health is hiring a fractional, part-time Medical Director (remote, CA only) to oversee clinical quality and medical policy.",
-        "posted_date": "2026-09-28",
-        "discovered_date": "2026-09-29"
       }
     ],
     "Media": [
@@ -12103,6 +12073,21 @@
       }
     ],
     "Other": [
+      {
+        "title": "PR & Corporate Communications Consultant (Fractional)",
+        "company": "Nest Health",
+        "location": "Remote / United States",
+        "url": "https://jobs.ashbyhq.com/nest-health/c7dac8fa-9f66-4dac-a2c8-169cb43c4320",
+        "source": "Ashby",
+        "functional_role": "Marketing",
+        "industry": "Other",
+        "commitment": "25–30 hours/month",
+        "compensation": "$145/hour",
+        "description": "Build Nest Health’s PR roadmap, pitch national and local media, and develop executive thought leadership for the family-based care provider.",
+        "posted_date": null,
+        "id": "pr-corporate-communications-consultant-fractional-nest-health",
+        "discovered_date": "2026-12-25"
+      },
       {
         "id": "fractional-chief-financial-officer-cfo-tafelmusik",
         "title": "Fractional Chief Financial Officer (CFO)",
@@ -14417,6 +14402,21 @@
       }
     ],
     "SaaS": [
+      {
+        "title": "Fractional Chief Marketing Officer (CMO)",
+        "company": "TalnFlo",
+        "location": "Remote / United States",
+        "url": "https://app.talnflo.com/jobs/fractional-chief-marketing-officer-cmo-usuh10",
+        "source": "TalnFlo",
+        "functional_role": "CMO",
+        "industry": "SaaS",
+        "commitment": "5–10 hours/week",
+        "compensation": "Monthly retainer based on experience",
+        "description": "Lead organic acquisition and free-to-paid conversion for TalnFlo’s talent platform, and mentor the marketing coordinator who runs day-to-day execution.",
+        "posted_date": null,
+        "id": "fractional-chief-marketing-officer-cmo-talnflo",
+        "discovered_date": "2026-12-25"
+      },
       {
         "id": "interim-marketing-director-maternity-cover-6-months-bitmovin",
         "title": "Interim Marketing Director (Maternity Cover) - 6 months",

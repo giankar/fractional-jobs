@@ -1,9 +1,54 @@
 {
   "feed": "fractional-jobs",
   "description": "Daily fractional job listings crawled and classified by Zaro",
-  "last_updated": "2026-12-27T07:01:18+04:00",
+  "last_updated": "2026-12-28T07:01:03+04:00",
   "total_jobs": 500,
   "jobs": [
+    {
+      "id": "fractional-cfo-peripass",
+      "title": "Fractional CFO",
+      "company": "Peripass",
+      "location": "Hybrid / Ghent, Belgium",
+      "url": "https://peripass.recruitee.com/o/fractional-cfo",
+      "source": "Recruitee",
+      "functional_role": "CFO",
+      "industry": "SaaS",
+      "commitment": "3 days/week",
+      "compensation": null,
+      "description": "Partner with the CEO and board to lead financial planning, cash management, and reporting as the logistics software company expands internationally.",
+      "posted_date": null,
+      "discovered_date": "2026-12-28"
+    },
+    {
+      "id": "product-designer-contract-poka-labs",
+      "title": "Product Designer (Contract)",
+      "company": "Poka Labs",
+      "location": "Remote / US",
+      "url": "https://www.ycombinator.com/companies/poka-labs/jobs/xN6fjEX-product-designer-contract",
+      "source": "Y Combinator",
+      "functional_role": "Design",
+      "industry": "AI/ML",
+      "commitment": "10–15 hours/week",
+      "compensation": "$4K–$7K/month",
+      "description": "Design quoting and pricing workflows for industrial manufacturers, working directly with the technical co-founder and engineering team. The initial contract is one to two months, with potential to extend.",
+      "posted_date": null,
+      "discovered_date": "2026-12-28"
+    },
+    {
+      "id": "fractional-chief-technology-officer-thanos-labs",
+      "title": "Fractional Chief Technology Officer",
+      "company": "Thanos Labs",
+      "location": "Remote / US",
+      "url": "https://thanoslab.com/careers/fractional-chief-technology-officer",
+      "source": "Thanos Labs Careers",
+      "functional_role": "CTO",
+      "industry": "AI/ML",
+      "commitment": "Part-time",
+      "compensation": null,
+      "description": "Own the technical architecture and engineering roadmap for the AI platform and client web and mobile products. Set engineering standards, mentor engineers, and advise leadership on technology decisions.",
+      "posted_date": null,
+      "discovered_date": "2026-12-28"
+    },
     {
       "id": "fractional-chief-operating-officer-coo-thanos-labs",
       "title": "Fractional Chief Operating Officer (COO)",
@@ -7458,51 +7503,6 @@
       "description": "Fractional CIO for CMMC compliance partnership at Horizon Industries, direct apply via Greenhouse.",
       "posted_date": "2026-09-14",
       "discovered_date": "2026-09-30"
-    },
-    {
-      "id": "interim-gtm-recruiter-stripe",
-      "title": "Interim GTM Recruiter",
-      "company": "Stripe",
-      "location": "Remote (US)",
-      "url": "https://app.welcometothejungle.com/jobs/jlnmC_Om",
-      "source": "GoFractional",
-      "functional_role": "HR",
-      "industry": "FinTech",
-      "commitment": "Contract-to-hire",
-      "compensation": "$95-$135/hr (est.)",
-      "description": "Interim go-to-market recruiter at Stripe via Welcome to the Jungle (direct apply).",
-      "posted_date": "2026-09-13",
-      "discovered_date": "2026-09-30"
-    },
-    {
-      "id": "vp-sales-business-development-versance",
-      "title": "VP, Sales & Business Development",
-      "company": "Versance",
-      "location": "Remote (Canada only)",
-      "url": "https://www.linkedin.com/jobs/view/4471681371",
-      "source": "FractionalJobs.io",
-      "functional_role": "Sales",
-      "industry": "AI/ML",
-      "commitment": "10-20 hrs/week",
-      "compensation": null,
-      "description": "Versance.ai is hiring a fractional VP of Sales & Business Development to lead GTM remotely from Canada.",
-      "posted_date": "2026-09-28",
-      "discovered_date": "2026-09-29"
-    },
-    {
-      "id": "seo-content-coordinator-linktree",
-      "title": "SEO Content Coordinator",
-      "company": "Linktree",
-      "location": "Australia | Remote (Melbourne, VIC; Sydney, NSW)",
-      "url": "https://jobs.gem.com/linktree/am9icG9zdDqrM0TrjymEC4m0liaLRNia",
-      "source": "GoFractional",
-      "functional_role": "Marketing",
-      "industry": "Other",
-      "commitment": null,
-      "compensation": "$100-$160/hr",
-      "description": "The role involves managing web content production, including editorial standards, contributor management, and landing page copy. It requires 2+ years of experience in content production, ideally in a high-volume environment. The position is remote, based in Australia, with a 6-month contract duratio",
-      "posted_date": "2026-09-28",
-      "discovered_date": "2026-09-29"
     }
   ]
 }

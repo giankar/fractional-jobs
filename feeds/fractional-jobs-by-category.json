@@ -1,9 +1,24 @@
 {
   "feed": "fractional-jobs-by-category",
   "description": "Fractional jobs grouped by functional role and industry",
-  "last_updated": "2026-12-28T07:01:03+04:00",
+  "last_updated": "2026-12-29T07:01:07+04:00",
   "by_functional_role": {
     "CFO": [
+      {
+        "id": "fractional-cfo-baybloom-software",
+        "title": "Fractional CFO",
+        "company": "Baybloom Software",
+        "location": "Remote / US Eastern business-hours overlap",
+        "url": "https://baybloom.ai/careers/fractional-cfo",
+        "source": "Baybloom Software",
+        "functional_role": "CFO",
+        "industry": "Other",
+        "commitment": "Part-time",
+        "compensation": null,
+        "description": "Own cash forecasting, financial reporting and controls. Work with the founder on pricing, project margins and preparation for financing or investment.",
+        "posted_date": null,
+        "discovered_date": "2026-12-29"
+      },
       {
         "id": "fractional-cfo-peripass",
         "title": "Fractional CFO",
@@ -1751,21 +1766,6 @@
         "posted_date": "2026-09-29",
         "id": "chief-technology-officer-part-time-fractional-bimm",
         "discovered_date": "2026-10-01"
-      },
-      {
-        "id": "fractional-chief-information-officer-cio-horizon-industries",
-        "title": "Fractional Chief Information Officer (CIO)",
-        "company": "Horizon Industries",
-        "location": "Remote",
-        "url": "https://job-boards.greenhouse.io/horizonindustrieslimited/jobs/5419749008",
-        "source": "GoFractional",
-        "functional_role": "CTO",
-        "industry": "Enterprise",
-        "commitment": "CMMC compliance partnership",
-        "compensation": null,
-        "description": "Fractional CIO for CMMC compliance partnership at Horizon Industries, direct apply via Greenhouse.",
-        "posted_date": "2026-09-14",
-        "discovered_date": "2026-09-30"
       }
     ],
     "Data": [
@@ -2268,6 +2268,21 @@
       }
     ],
     "Engineering": [
+      {
+        "id": "moonlighter-designer-frontera-space",
+        "title": "Moonlighter - Designer",
+        "company": "Frontera Space",
+        "location": "Remote / United States",
+        "url": "https://jobs.workable.com/view/qJHjPkBbmG2ZjhrmaU3LUS/remote-moonlighter---designer-in-texas-at-frontera-space",
+        "source": "Workable",
+        "functional_role": "Engineering",
+        "industry": "Other",
+        "commitment": "10 hours/week",
+        "compensation": "Competitive, based on experience and qualifications",
+        "description": "Develop mechanical designs, CAD models and engineering drawings for aerospace hardware as a part-time independent contractor.",
+        "posted_date": "2026-12-23",
+        "discovered_date": "2026-12-29"
+      },
       {
         "id": "fractional-technical-lead-architect-revival-group-ai",
         "title": "Fractional Technical Lead & Architect",
@@ -3364,24 +3379,24 @@
         "description": "Reporting accountant at cybersecurity firm Darktrace; posted via Welcome to the Jungle (direct apply).",
         "posted_date": "2026-09-29",
         "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "interim-compliance-manager-cfc",
-        "title": "Interim Compliance Manager",
-        "company": "CFC",
-        "location": "London, UK",
-        "url": "https://cfc.pinpointhq.com/postings/5265dfd0-d4b8-4d29-aa42-7a8893b71b54",
-        "source": "GoFractional",
-        "functional_role": "Finance",
-        "industry": "FinTech",
-        "commitment": "6-month FTC",
-        "compensation": null,
-        "description": "Interim compliance manager (6-month FTC) at insurance fintech CFC via Pinpoint ATS.",
-        "posted_date": "2026-09-15",
-        "discovered_date": "2026-09-30"
       }
     ],
     "HR": [
+      {
+        "id": "fractional-hr-talent-advisor-contract-bloom",
+        "title": "Fractional HR & Talent Advisor (Contract)",
+        "company": "Bloom",
+        "location": "Remote-first / Ontario, Canada; occasional onsite client visits",
+        "url": "https://jobs.lever.co/bloom/04ac49f2-948e-4e8f-8c18-c116cd15892a",
+        "source": "Lever",
+        "functional_role": "HR",
+        "industry": "Other",
+        "commitment": "2–3 days/week",
+        "compensation": "$40–$50/hour",
+        "description": "Join Bloom as an independent contractor for an ongoing client engagement, leading recruitment and developing HR systems while advising on people operations.",
+        "posted_date": null,
+        "discovered_date": "2026-12-29"
+      },
       {
         "title": "Principal, People Strategy (Fractional Senior HR Partner)",
         "company": "LaunchWell Group",
@@ -3996,21 +4011,6 @@
         "description": "Part-time corporate recruiter at DTC nutrition brand Oats Overnight via UKG recruitment portal (direct apply).",
         "posted_date": "2026-09-29",
         "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "fractional-women-s-health-recruiter-diana-health",
-        "title": "Fractional Women's Health Recruiter",
-        "company": "Diana Health",
-        "location": "Remote (US)",
-        "url": "https://job-boards.greenhouse.io/dianahealth94/jobs/5420904008",
-        "source": "GoFractional",
-        "functional_role": "HR",
-        "industry": "HealthTech",
-        "commitment": "Q4 contract",
-        "compensation": null,
-        "description": "Fractional recruiter supporting Q4 hiring for women's health provider Diana Health, via Greenhouse.",
-        "posted_date": "2026-09-14",
-        "discovered_date": "2026-09-30"
       }
     ],
     "Legal": [
@@ -4391,6 +4391,21 @@
       }
     ],
     "Marketing": [
+      {
+        "id": "fractional-growth-lead-mavan",
+        "title": "Fractional Growth Lead",
+        "company": "MAVAN",
+        "location": "Remote",
+        "url": "https://dispatch.mavan.com/careers/fractional-growth-lead",
+        "source": "MAVAN",
+        "functional_role": "Marketing",
+        "industry": "Other",
+        "commitment": "3–4 hours of daily overlap between 9:00 AM PT and 5:00 PM ET",
+        "compensation": "$80/hour",
+        "description": "Lead client growth engagements, build 90-day growth plans and translate paid acquisition, lifecycle and analytics results into recommendations.",
+        "posted_date": null,
+        "discovered_date": "2026-12-29"
+      },
       {
         "id": "growth-marketing-manager-kalama",
         "title": "Growth & Marketing Manager",
@@ -5664,21 +5679,6 @@
         "compensation": "$95-$150/hr (est.)",
         "description": "Contract brand marketing manager for events and activations at western sports and entertainment company Teton Ridge.",
         "posted_date": "2026-09-16",
-        "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "fractional-account-manager-influencer-marketing-viral-nation",
-        "title": "Fractional Account Manager, Influencer Marketing",
-        "company": "Viral Nation",
-        "location": "Germany (On-site)",
-        "url": "https://job-boards.greenhouse.io/viralnation/jobs/5238128007",
-        "source": "GoFractional",
-        "functional_role": "Marketing",
-        "industry": "Media",
-        "commitment": "3-month contract, 20 hrs/week",
-        "compensation": "$90-$125/hr (est.)",
-        "description": "Fractional account manager for influencer marketing campaigns at Viral Nation, 3-month contract via Greenhouse.",
-        "posted_date": "2026-09-15",
         "discovered_date": "2026-09-30"
       }
     ],
@@ -10354,21 +10354,6 @@
         "description": "Reporting accountant at cybersecurity firm Darktrace; posted via Welcome to the Jungle (direct apply).",
         "posted_date": "2026-09-29",
         "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "fractional-chief-information-officer-cio-horizon-industries",
-        "title": "Fractional Chief Information Officer (CIO)",
-        "company": "Horizon Industries",
-        "location": "Remote",
-        "url": "https://job-boards.greenhouse.io/horizonindustrieslimited/jobs/5419749008",
-        "source": "GoFractional",
-        "functional_role": "CTO",
-        "industry": "Enterprise",
-        "commitment": "CMMC compliance partnership",
-        "compensation": null,
-        "description": "Fractional CIO for CMMC compliance partnership at Horizon Industries, direct apply via Greenhouse.",
-        "posted_date": "2026-09-14",
-        "discovered_date": "2026-09-30"
       }
     ],
     "FinTech": [
@@ -10776,21 +10761,6 @@
         "posted_date": "2026-09-29",
         "id": "senior-technical-recruiter-contract-with-option-to-hire-very-good-security",
         "discovered_date": "2026-10-01"
-      },
-      {
-        "id": "interim-compliance-manager-cfc",
-        "title": "Interim Compliance Manager",
-        "company": "CFC",
-        "location": "London, UK",
-        "url": "https://cfc.pinpointhq.com/postings/5265dfd0-d4b8-4d29-aa42-7a8893b71b54",
-        "source": "GoFractional",
-        "functional_role": "Finance",
-        "industry": "FinTech",
-        "commitment": "6-month FTC",
-        "compensation": null,
-        "description": "Interim compliance manager (6-month FTC) at insurance fintech CFC via Pinpoint ATS.",
-        "posted_date": "2026-09-15",
-        "discovered_date": "2026-09-30"
       }
     ],
     "HealthTech": [
@@ -11633,21 +11603,6 @@
         "description": "Contract project manager for global supply chain management at Vertex Pharmaceuticals via Katalyst Healthcare's JobDiva portal.",
         "posted_date": "2026-09-28",
         "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "fractional-women-s-health-recruiter-diana-health",
-        "title": "Fractional Women's Health Recruiter",
-        "company": "Diana Health",
-        "location": "Remote (US)",
-        "url": "https://job-boards.greenhouse.io/dianahealth94/jobs/5420904008",
-        "source": "GoFractional",
-        "functional_role": "HR",
-        "industry": "HealthTech",
-        "commitment": "Q4 contract",
-        "compensation": null,
-        "description": "Fractional recruiter supporting Q4 hiring for women's health provider Diana Health, via Greenhouse.",
-        "posted_date": "2026-09-14",
-        "discovered_date": "2026-09-30"
       }
     ],
     "Media": [
@@ -12070,24 +12025,69 @@
         "description": "Contract brand marketing manager for events and activations at western sports and entertainment company Teton Ridge.",
         "posted_date": "2026-09-16",
         "discovered_date": "2026-09-30"
-      },
-      {
-        "id": "fractional-account-manager-influencer-marketing-viral-nation",
-        "title": "Fractional Account Manager, Influencer Marketing",
-        "company": "Viral Nation",
-        "location": "Germany (On-site)",
-        "url": "https://job-boards.greenhouse.io/viralnation/jobs/5238128007",
-        "source": "GoFractional",
-        "functional_role": "Marketing",
-        "industry": "Media",
-        "commitment": "3-month contract, 20 hrs/week",
-        "compensation": "$90-$125/hr (est.)",
-        "description": "Fractional account manager for influencer marketing campaigns at Viral Nation, 3-month contract via Greenhouse.",
-        "posted_date": "2026-09-15",
-        "discovered_date": "2026-09-30"
       }
     ],
     "Other": [
+      {
+        "id": "fractional-cfo-baybloom-software",
+        "title": "Fractional CFO",
+        "company": "Baybloom Software",
+        "location": "Remote / US Eastern business-hours overlap",
+        "url": "https://baybloom.ai/careers/fractional-cfo",
+        "source": "Baybloom Software",
+        "functional_role": "CFO",
+        "industry": "Other",
+        "commitment": "Part-time",
+        "compensation": null,
+        "description": "Own cash forecasting, financial reporting and controls. Work with the founder on pricing, project margins and preparation for financing or investment.",
+        "posted_date": null,
+        "discovered_date": "2026-12-29"
+      },
+      {
+        "id": "fractional-growth-lead-mavan",
+        "title": "Fractional Growth Lead",
+        "company": "MAVAN",
+        "location": "Remote",
+        "url": "https://dispatch.mavan.com/careers/fractional-growth-lead",
+        "source": "MAVAN",
+        "functional_role": "Marketing",
+        "industry": "Other",
+        "commitment": "3–4 hours of daily overlap between 9:00 AM PT and 5:00 PM ET",
+        "compensation": "$80/hour",
+        "description": "Lead client growth engagements, build 90-day growth plans and translate paid acquisition, lifecycle and analytics results into recommendations.",
+        "posted_date": null,
+        "discovered_date": "2026-12-29"
+      },
+      {
+        "id": "fractional-hr-talent-advisor-contract-bloom",
+        "title": "Fractional HR & Talent Advisor (Contract)",
+        "company": "Bloom",
+        "location": "Remote-first / Ontario, Canada; occasional onsite client visits",
+        "url": "https://jobs.lever.co/bloom/04ac49f2-948e-4e8f-8c18-c116cd15892a",
+        "source": "Lever",
+        "functional_role": "HR",
+        "industry": "Other",
+        "commitment": "2–3 days/week",
+        "compensation": "$40–$50/hour",
+        "description": "Join Bloom as an independent contractor for an ongoing client engagement, leading recruitment and developing HR systems while advising on people operations.",
+        "posted_date": null,
+        "discovered_date": "2026-12-29"
+      },
+      {
+        "id": "moonlighter-designer-frontera-space",
+        "title": "Moonlighter - Designer",
+        "company": "Frontera Space",
+        "location": "Remote / United States",
+        "url": "https://jobs.workable.com/view/qJHjPkBbmG2ZjhrmaU3LUS/remote-moonlighter---designer-in-texas-at-frontera-space",
+        "source": "Workable",
+        "functional_role": "Engineering",
+        "industry": "Other",
+        "commitment": "10 hours/week",
+        "compensation": "Competitive, based on experience and qualifications",
+        "description": "Develop mechanical designs, CAD models and engineering drawings for aerospace hardware as a part-time independent contractor.",
+        "posted_date": "2026-12-23",
+        "discovered_date": "2026-12-29"
+      },
       {
         "title": "Fractional CFO",
         "company": "Enscicon Corporation",

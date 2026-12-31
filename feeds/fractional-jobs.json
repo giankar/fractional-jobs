@@ -1,9 +1,39 @@
 {
   "feed": "fractional-jobs",
   "description": "Daily fractional job listings crawled and classified by Zaro",
-  "last_updated": "2026-12-30T07:01:59+04:00",
+  "last_updated": "2026-12-31T07:01:38+04:00",
   "total_jobs": 500,
   "jobs": [
+    {
+      "id": "product-designer-contract-fractional-floe-labs",
+      "title": "Product Designer (Contract / Fractional)",
+      "company": "Floe Labs",
+      "location": "Remote / Worldwide",
+      "url": "https://wellfound.com/jobs/3807730-product-designer-contract-fractional",
+      "source": "Wellfound",
+      "functional_role": "Design",
+      "industry": "Crypto/Web3",
+      "commitment": "10–20 hours/week; initial 3 months",
+      "compensation": "Competitive hourly rate",
+      "description": "Redesign peer-to-peer lending workflows and build a scalable design system. The role also covers user testing and interface design for the company’s lending agent.",
+      "posted_date": null,
+      "discovered_date": "2026-12-31"
+    },
+    {
+      "id": "fractional-accounts-payable-specialist-thrasher-group",
+      "title": "Fractional Accounts Payable Specialist",
+      "company": "Thrasher Group",
+      "location": "Papillion, NE",
+      "url": "https://thrasher.breezy.hr/p/18247f2b8f1f-fractional-accounts-payable-specialist",
+      "source": "Breezy HR",
+      "functional_role": "Finance",
+      "industry": "Other",
+      "commitment": "3+ months",
+      "compensation": "Starting at $31/hour",
+      "description": "Cover a maternity leave assignment by processing vendor invoices, coordinating payments and customer refunds, and maintaining accounts payable records.",
+      "posted_date": null,
+      "discovered_date": "2026-12-31"
+    },
     {
       "id": "freelance-product-manager-marketing-tech-corepower-yoga",
       "title": "Freelance Product Manager - Marketing Tech",
@@ -7472,36 +7502,6 @@
       "description": "Own end-to-end hiring for engineering roles and help improve recruiting processes for a payment tokenization company.",
       "posted_date": "2026-09-29",
       "id": "senior-technical-recruiter-contract-with-option-to-hire-very-good-security",
-      "discovered_date": "2026-10-01"
-    },
-    {
-      "title": "Interim General Manager",
-      "company": "Fallen Leaf Lake Community Services District",
-      "location": "Hybrid seasonal / South Lake Tahoe, CA",
-      "url": "https://app.dover.com/apply/fllcsd/faf1074d-3654-4928-805e-0f767738fadd",
-      "source": "Fallen Leaf Lake CSD / Dover",
-      "functional_role": "Operations",
-      "industry": "Other",
-      "commitment": "0.75 FTE; approximately 1 year (seasonal full-time/half-time)",
-      "compensation": "$100,000–$145,000 annual base (prorated) + $10,000 healthcare stipend",
-      "description": "Serve as interim chief administrative officer, directing district operations, budgets, contracts, and board relations during the search for a permanent manager.",
-      "posted_date": "2026-09-28",
-      "id": "interim-general-manager-fallen-leaf-lake-community-services-district",
-      "discovered_date": "2026-10-01"
-    },
-    {
-      "title": "Analytics Engineer Contractor",
-      "company": "Blueland",
-      "location": "Remote",
-      "url": "https://jobs.lever.co/blueland/cbf895e5-e884-4805-9be5-c71d25d38a22",
-      "source": "Blueland / Lever",
-      "functional_role": "Data",
-      "industry": "Consumer",
-      "commitment": "40 hours/week; December 2026–May 2027",
-      "compensation": "$150–$175/hour",
-      "description": "Contract analytics engineer to maintain Looker/LookML reporting and data operations while covering a maternity leave at a sustainable cleaning-products company.",
-      "posted_date": "2026-09-29",
-      "id": "analytics-engineer-contractor-blueland",
       "discovered_date": "2026-10-01"
     }
   ]
